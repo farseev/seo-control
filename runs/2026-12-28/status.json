@@ -1,7 +1,7 @@
 {
  "week_of": "2026-12-28",
  "started": "2026-12-27T22:42:58+08:00",
- "offline_alert_sent": false,
+ "offline_alert_sent": true,
  "sites": {
   "somin-ai": {
    "state": "blocked",
@@ -40,10 +40,10 @@
    "problem": "Not scheduled: the weekly runs start on 3 January 2027"
   },
   "farseev-com": {
-   "state": "working",
-   "updated": "2026-12-27T22:42:58+08:00",
+   "state": "waiting",
+   "updated": "2026-12-27T22:43:19+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Nothing written or published. (1) The scheduled task has no access to the repository farseev/personal-website, and a scheduled run cannot add one. (2) Three Chrome browsers are connected and none is marked as being on the task's computer, so none was used."
   }
  }
 }

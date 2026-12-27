@@ -209,6 +209,41 @@
    "published": "2026-11-08",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "Muse Interests: Meta Turns AI Chats Into Ad Signals | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/meta-muse-interests-chat-ad-signals/",
+   "published": "2026-12-28",
+   "target_query": null,
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Google's Gemini Agent Can Now Call Your Business | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/gemini-agent-calls-businesses/",
+   "published": "2026-12-29",
+   "target_query": null,
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Ads in AI Answers: Reading WPP Media's 2027 Forecast | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/ai-answer-ads-wpp-media-forecast-2027/",
+   "published": "2026-12-30",
+   "target_query": null,
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Bots Send 60% of Web Page Requests. Who Reads Your Site? | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/",
+   "published": "2026-12-31",
+   "target_query": null,
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Productivity Is Up 20% in AI-Exposed Industries. Now What? | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/",
+   "published": "2027-01-01",
+   "target_query": null,
+   "run": "2026-12-28"
   }
  ]
 }

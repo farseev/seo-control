@@ -1,1 +1,47 @@
-{"urls": []}
+{
+ "urls": [
+  {
+   "url": "https://farseev.com/blog/meta-muse-interests-chat-ad-signals/",
+   "status": "requested",
+   "added": "2026-12-27",
+   "pr": null,
+   "requests": [
+    "2026-12-27"
+   ]
+  },
+  {
+   "url": "https://farseev.com/blog/gemini-agent-calls-businesses/",
+   "status": "requested",
+   "added": "2026-12-27",
+   "pr": null,
+   "requests": [
+    "2026-12-27"
+   ]
+  },
+  {
+   "url": "https://farseev.com/blog/ai-answer-ads-wpp-media-forecast-2027/",
+   "status": "requested",
+   "added": "2026-12-27",
+   "pr": null,
+   "requests": [
+    "2026-12-27"
+   ]
+  },
+  {
+   "url": "https://farseev.com/blog/cloudflare-2026-bots-web-page-requests/",
+   "status": "live",
+   "added": "2026-12-27",
+   "pr": null,
+   "requests": []
+  },
+  {
+   "url": "https://farseev.com/blog/anthropic-economic-index-december-2026-productivity/",
+   "status": "requested",
+   "added": "2026-12-27",
+   "pr": null,
+   "requests": [
+    "2026-12-27"
+   ]
+  }
+ ]
+}

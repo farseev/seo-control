@@ -40,10 +40,10 @@
    "problem": "Not scheduled: the weekly runs start on 3 January 2027"
   },
   "farseev-com": {
-   "state": "waiting",
-   "updated": "2026-12-27T23:11:13+08:00",
+   "state": "working",
+   "updated": "2026-12-27T23:11:48+08:00",
    "urls": [],
-   "problem": "Nothing written or published. Three Chrome browsers are connected and none is marked as being on the task's computer, so none was used. Repository access, missing in the earlier run, now works."
+   "problem": ""
   }
  },
  "test_notes": [
@@ -53,6 +53,7 @@
   "Push to farseev/personal-website: not attempted. GitHub access to it is not enabled for this scheduled task, and a scheduled run cannot add repositories.",
   "Attached Project docs: can be read from this run.",
   "Run time: about 2 minutes. It stopped before any article was written.",
-  "2026-12-27T23:11:13+08:00: second run. Dry-run pushes (nothing written) were accepted for six website repositories; defygroup-cloud/website can be read but refused the push with error 403. The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week."
+  "2026-12-27T23:11:13+08:00: second run. Dry-run pushes (nothing written) were accepted for six website repositories; defygroup-ai can be read but its push was refused. The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week.",
+  "Repository check: control repository attached yes, push yes; somin-ai attached yes, push yes; touchigh-ai attached yes, push yes; defygroup-ai attached yes, push no; accordion-sg attached yes, push yes; faithdriven-sg attached yes, push yes; orthodox-sg attached yes, push yes; farseev-com attached yes, push yes."
  ]
 }

@@ -53,6 +53,6 @@
   "Push to farseev/personal-website: not attempted. GitHub access to it is not enabled for this scheduled task, and a scheduled run cannot add repositories.",
   "Attached Project docs: can be read from this run.",
   "Run time: about 2 minutes. It stopped before any article was written.",
-  "2026-12-27T23:11:13+08:00: second run. The task now has the website repositories (dry-run pushes only, nothing written). The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week."
+  "2026-12-27T23:11:13+08:00: second run. Dry-run pushes (nothing written) were accepted for six website repositories; defygroup-cloud/website can be read but refused the push with error 403. The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week."
  ]
 }

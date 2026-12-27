@@ -40,10 +40,10 @@
    "problem": "Not scheduled: the weekly runs start on 3 January 2027"
   },
   "farseev-com": {
-   "state": "blocked",
-   "updated": "2026-12-27T22:40:00+08:00",
+   "state": "waiting",
+   "updated": "2026-12-27T22:40:54+08:00",
    "urls": [],
-   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+   "problem": ""
   }
  }
 }

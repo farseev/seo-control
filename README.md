@@ -3,6 +3,12 @@
 Settings, past topics and run status for the weekly articles on seven websites.
 This repository is public. Never put Search Console, Analytics or keyword figures, keys, or messages in it.
 
+## Sites on hold
+
+The owner has not approved publishing on a site before the `on_hold_until` date in its `profile.json`.
+Before that date, do not work on the site, do not change its status and do not send an alert about it.
+For the week of 28 December 2026 only **farseev-com** is approved.
+
 | Folder | What it holds |
 |---|---|
 | `customers/<site>/profile.json` | Settings for one site: repository, address pattern, languages, rules |

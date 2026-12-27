@@ -64,7 +64,7 @@
     "sitemap_path": "sitemap.xml",
     "sitemap_url": "https://orthodox.sg/sitemap.xml",
     "llms_path": "llms.txt",
-    "notes": "Read README.md first. zh-hant and hi come from tools/i18n.py; the other languages are hand-made pages in blog/<lang>/ and need the same structure as the newest article. tools/check_site.py must pass. Only the 20 Readings languages; leave parish pages, photos and permissions alone. Dates and feasts must match the site's own calendar. Quote Scripture and Fathers only from a checked, public-domain source."
+    "notes": "Before writing, read the project doc claude/orthodox-site-notes.md: it holds the owner's rules, including the style and the strict rules for article illustrations. If it cannot be read, mark this site blocked and say so. Read README.md first. zh-hant and hi come from tools/i18n.py; the other languages are hand-made pages in blog/<lang>/ and need the same structure as the newest article. tools/check_site.py must pass. Only the 20 Readings languages; leave parish pages, photos and permissions alone. Dates and feasts must match the site's own calendar. Quote Scripture and Fathers only from a checked, public-domain source."
   },
   "narratives": {
     "mode": "off",
@@ -118,5 +118,6 @@
       "safety advice",
       "church politics and disputes between jurisdictions"
     ]
-  }
+  },
+  "on_hold_until": "2027-01-03"
 }

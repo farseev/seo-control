@@ -45,5 +45,13 @@
    "urls": [],
    "problem": "Nothing written or published. (1) The scheduled task has no access to the repository farseev/personal-website, and a scheduled run cannot add one. (2) Three Chrome browsers are connected and none is marked as being on the task's computer, so none was used."
   }
- }
+ },
+ "test_notes": [
+  "Claude in Chrome: the connection answered and listed three Mac browsers, but none was marked as the Mac mini, so none was opened.",
+  "Search Console, Trends and Keyword Planner: not tested, because no browser was chosen.",
+  "Push to farseev/seo-control: worked.",
+  "Push to farseev/personal-website: not attempted. GitHub access to it is not enabled for this scheduled task, and a scheduled run cannot add repositories.",
+  "Attached Project docs: can be read from this run.",
+  "Run time: about 2 minutes. It stopped before any article was written."
+ ]
 }

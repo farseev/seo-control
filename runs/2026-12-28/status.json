@@ -41,9 +41,9 @@
   },
   "farseev-com": {
    "state": "waiting",
-   "updated": "2026-12-27T22:43:19+08:00",
+   "updated": "2026-12-27T23:11:13+08:00",
    "urls": [],
-   "problem": "Nothing written or published. (1) The scheduled task has no access to the repository farseev/personal-website, and a scheduled run cannot add one. (2) Three Chrome browsers are connected and none is marked as being on the task's computer, so none was used."
+   "problem": "Nothing written or published. Three Chrome browsers are connected and none is marked as being on the task's computer, so none was used. Repository access, missing in the earlier run, now works."
   }
  },
  "test_notes": [
@@ -52,6 +52,7 @@
   "Push to farseev/seo-control: worked.",
   "Push to farseev/personal-website: not attempted. GitHub access to it is not enabled for this scheduled task, and a scheduled run cannot add repositories.",
   "Attached Project docs: can be read from this run.",
-  "Run time: about 2 minutes. It stopped before any article was written."
+  "Run time: about 2 minutes. It stopped before any article was written.",
+  "2026-12-27T23:11:13+08:00: second run. The task now has the website repositories (dry-run pushes only, nothing written). The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week."
  ]
 }

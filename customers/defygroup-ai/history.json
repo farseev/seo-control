@@ -1,0 +1,634 @@
+{
+ "articles": [
+  {
+   "title": "AI marketing strategy for small business: a 90-day plan | Defy",
+   "url": "https://defygroup.ai/blog/ai-marketing-strategy-small-business-90-days/",
+   "published": "2026-09-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Claude for marketing vs ChatGPT and Gemini: how to choose | Defy",
+   "url": "https://defygroup.ai/blog/chatgpt-claude-gemini-enterprise-marketing-teams/",
+   "published": "2026-09-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI content creation for small business that sounds like you | Defy",
+   "url": "https://defygroup.ai/blog/ai-content-creation-small-business-without-generic/",
+   "published": "2026-09-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agentic AI in enterprise marketing: an operating model | Defy",
+   "url": "https://defygroup.ai/blog/agentic-ai-enterprise-marketing-operating-model/",
+   "published": "2026-09-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI marketing tools for small business: a lean stack | Defy",
+   "url": "https://defygroup.ai/blog/ai-marketing-tools-small-business-lean-stack/",
+   "published": "2026-09-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI creative testing: pre-test ads at enterprise scale | Defy",
+   "url": "https://defygroup.ai/blog/ai-creative-testing-pre-testing-scale/",
+   "published": "2026-09-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI ads for small businesses: PMax and Advantage+ on a budget | Defy",
+   "url": "https://defygroup.ai/blog/ai-ads-small-business-performance-max-advantage-plus/",
+   "published": "2026-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI brand safety: labelling, C2PA and deepfake risk | Defy",
+   "url": "https://defygroup.ai/blog/ai-content-labelling-brand-safety/",
+   "published": "2026-10-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI ROI in small business marketing: a simple scorecard | Defy",
+   "url": "https://defygroup.ai/blog/ai-marketing-roi-small-business/",
+   "published": "2026-10-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI sales agents: fixing the B2B marketing-sales handoff | Defy",
+   "url": "https://defygroup.ai/blog/ai-sales-agents-b2b-marketing-handoff/",
+   "published": "2026-10-12",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI chatbot for website: does your small business need one? | Defy",
+   "url": "https://defygroup.ai/blog/ai-chatbot-for-small-business-website/",
+   "published": "2026-10-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Ad personalisation without losing your audience’s trust | Defy",
+   "url": "https://defygroup.ai/blog/ad-personalisation-without-third-party-data/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI readiness assessment for agencies: 4 dimensions | Defy",
+   "url": "https://defygroup.ai/blog/agency-ai-readiness-four-dimensions/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI marketing tools for agencies: build a stack that works | Defy",
+   "url": "https://defygroup.ai/blog/agency-ai-stack-integration/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency burnout: which repetitive work to automate | Defy",
+   "url": "https://defygroup.ai/blog/agency-burnout-automate-repetitive-work/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency consolidation or roster? Lessons from two deals | Defy",
+   "url": "https://defygroup.ai/blog/agency-consolidation-vs-roster/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing dashboard overload: ask questions instead | Defy",
+   "url": "https://defygroup.ai/blog/agency-dashboard-fatigue-ai-questions/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI impact on agency jobs: rebuilding the junior ladder | Defy",
+   "url": "https://defygroup.ai/blog/agency-entry-level-talent-ai/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency pricing models: how to charge fairly for AI | Defy",
+   "url": "https://defygroup.ai/blog/agency-pricing-models-fair-ai-pricing/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency remuneration: proving your value with social data | Defy",
+   "url": "https://defygroup.ai/blog/agency-remuneration-social-data-proof-of-value/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency sprint model: move fast without breaking strategy | Defy",
+   "url": "https://defygroup.ai/blog/agency-sprint-model-speed-strategy/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agentic AI advertising: how to keep humans in the loop | Defy",
+   "url": "https://defygroup.ai/blog/agentic-media-human-in-the-loop/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI adoption in agencies: fix the workflow first | Defy",
+   "url": "https://defygroup.ai/blog/ai-bad-process-document-workflows-first/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI and consumer behaviour: rebuilding agency insight | Defy",
+   "url": "https://defygroup.ai/blog/ai-consumer-behaviour-rebuild-agency-insights/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI content creation best practices for agencies | Defy",
+   "url": "https://defygroup.ai/blog/ai-content-quality-framework-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI data analysis in marketing: best practice for agencies | Defy",
+   "url": "https://defygroup.ai/blog/ai-data-analysis-verifiable-conclusions/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI marketing case studies with real numbers | Defy",
+   "url": "https://defygroup.ai/blog/ai-driven-agency-case-studies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI for independent agencies: the end of the holdcos? | Defy",
+   "url": "https://defygroup.ai/blog/ai-holding-company-model-independent-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI-native marketing organisation: what agencies sell next | Defy",
+   "url": "https://defygroup.ai/blog/ai-native-marketing-organization-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI resistance in agencies: a standards problem | Defy",
+   "url": "https://defygroup.ai/blog/ai-resistance-standards-not-people/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI tools for agencies: integration, not sprawl | Defy",
+   "url": "https://defygroup.ai/blog/ai-tools-agencies-mcp-integration/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI video production cost: why budgets don't shrink | Defy",
+   "url": "https://defygroup.ai/blog/ai-video-production-agency-economics/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Media consumption data in Singapore: what to trust | Defy",
+   "url": "https://defygroup.ai/blog/apac-agencies-market-intelligence/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "B2B content marketing: how to engage and generate leads | Defy",
+   "url": "https://defygroup.ai/blog/b2b-content-marketing-that-engages/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What to automate in an agency: 3 questions first | Defy",
+   "url": "https://defygroup.ai/blog/before-you-automate-three-questions-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Outcome-based agency remuneration: metrics that count | Defy",
+   "url": "https://defygroup.ai/blog/beyond-roas-cpa-outcome-based-agency-pay/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Black Friday for agencies: automate, then optimise | Defy",
+   "url": "https://defygroup.ai/blog/black-friday-agencies-automate-reporting/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Brand differentiation with AI without sounding generic | Defy",
+   "url": "https://defygroup.ai/blog/brand-differentiation-ai-without-sounding-generic/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency pitch: what Brazil's new Abracom/ABA guide changes | Defy",
+   "url": "https://defygroup.ai/blog/brazil-agency-pitches-category-intelligence/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Christmas social listening: an early-warning system | Defy",
+   "url": "https://defygroup.ai/blog/christmas-2026-social-listening-early-warning/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Cold-start problem: personalisation without user data | Defy",
+   "url": "https://defygroup.ai/blog/cold-start-ad-personalisation-public-personas/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social listening for agencies: spot trends in real time | Defy",
+   "url": "https://defygroup.ai/blog/continuous-social-listening-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Creative pre-testing: balance creativity and performance | Defy",
+   "url": "https://defygroup.ai/blog/creativity-vs-performance-pre-testing/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Measure AI ROI in agencies: define success first | Defy",
+   "url": "https://defygroup.ai/blog/define-success-before-deploying-ai-agency/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency AI strategy: don't build what platforms automate | Defy",
+   "url": "https://defygroup.ai/blog/dont-build-what-platforms-automate-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Engagement metrics your clients actually value | Defy",
+   "url": "https://defygroup.ai/blog/engagement-metrics-clients-value/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Brand differentiation strategy: find the unclaimed angle | Defy",
+   "url": "https://defygroup.ai/blog/escape-creative-sameness-category-intelligence/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Fragmented media consumption: how to unify audience data | Defy",
+   "url": "https://defygroup.ai/blog/fragmented-media-consumption-audience-data/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Audience research tools: what planners should automate | Defy",
+   "url": "https://defygroup.ai/blog/future-of-strategy-planners-automate/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to reach Gen Z consumers: communities, not age | Defy",
+   "url": "https://defygroup.ai/blog/gen-z-persona-clustering/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Optimise marketing budget ROI: global vs local creative | Defy",
+   "url": "https://defygroup.ai/blog/global-vs-local-campaign-budget/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Types of marketing agencies and AI: what changes | Defy",
+   "url": "https://defygroup.ai/blog/how-ai-disrupts-each-agency-type/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Imposter syndrome in agencies: what does AI change? | Defy",
+   "url": "https://defygroup.ai/blog/imposter-syndrome-agencies-ai-era/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Independent agency vs holding company: the data gap | Defy",
+   "url": "https://defygroup.ai/blog/independent-agencies-vs-holding-company-data/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI for independent agencies: mergers and the new scale | Defy",
+   "url": "https://defygroup.ai/blog/independent-agency-consolidation-spain-ai/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Influencer marketing reporting is the new battleground | Defy",
+   "url": "https://defygroup.ai/blog/influencer-agency-reporting-automation/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI metrics for agencies: measure results, not usage | Defy",
+   "url": "https://defygroup.ai/blog/measure-ai-results-not-usage-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to measure cross-platform engagement: method and tools | Defy",
+   "url": "https://defygroup.ai/blog/measure-cross-platform-engagement-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Media agencies and AI: what changes for independents | Defy",
+   "url": "https://defygroup.ai/blog/media-agencies-new-ai-era-independents/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI media planning: plan around consumer tensions | Defy",
+   "url": "https://defygroup.ai/blog/media-planning-real-personas-ai/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Closed-loop AI system for agencies: one shared layer | Defy",
+   "url": "https://defygroup.ai/blog/one-shared-layer-agency-ai-closed-loop/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Prove media ROI to clients: MMM and what to show | Defy",
+   "url": "https://defygroup.ai/blog/proving-media-roi-agencies-mmm/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Synthetic personas: promise or mirage for research? | Defy",
+   "url": "https://defygroup.ai/blog/respondent-free-research-synthetic-personas/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Retail media networks and agencies: who owns the budget? | Defy",
+   "url": "https://defygroup.ai/blog/retail-media-agency-ownership/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI-native agency: the 5 levels of AI adoption | Defy",
+   "url": "https://defygroup.ai/blog/speed-is-not-progress-ai-native-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI roles in agencies: builders, users, approvers | Defy",
+   "url": "https://defygroup.ai/blog/stop-making-ai-everyones-job-builders-users-approvers/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Synthetic audiences: how agencies keep AI research honest | Defy",
+   "url": "https://defygroup.ai/blog/synthetic-audiences-agencies-validation/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Tariffs and marketing strategy: what to adjust now | Defy",
+   "url": "https://defygroup.ai/blog/tariffs-marketing-strategy-messages-budgets/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency service offering: which service should you stop? | Defy",
+   "url": "https://defygroup.ai/blog/when-to-stop-an-agency-service/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Will AI replace marketing agencies? The honest maths | Defy",
+   "url": "https://defygroup.ai/blog/will-ai-replace-agencies/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency pitch strategy: the 48-hour category insight sprint | Defy",
+   "url": "https://defygroup.ai/blog/win-agency-pitches-ai-category-insight/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI personalization at scale without losing customer trust | Defy",
+   "url": "https://defygroup.ai/blog/ai-personalization-at-scale-trust/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI adoption in small business: closing the integration gap | Defy",
+   "url": "https://defygroup.ai/blog/ai-adoption-small-business-integration-gap/",
+   "published": "2026-10-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing mix modelling in the AI era: beyond the click | Defy",
+   "url": "https://defygroup.ai/blog/marketing-mix-modelling-ai-era/",
+   "published": "2026-10-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI social media marketing for small teams: what works now | Defy",
+   "url": "https://defygroup.ai/blog/ai-social-media-marketing-small-teams/",
+   "published": "2026-10-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI media buying: how enterprises keep control | Defy",
+   "url": "https://defygroup.ai/blog/ai-media-buying-black-box-control/",
+   "published": "2026-10-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI customer segmentation for small businesses | Defy",
+   "url": "https://defygroup.ai/blog/ai-customer-segmentation-small-business/",
+   "published": "2026-11-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI transformation in marketing: roles and skills | Defy",
+   "url": "https://defygroup.ai/blog/ai-transformation-marketing-roles-skills/",
+   "published": "2026-11-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI lead generation for small businesses, without the spam | Defy",
+   "url": "https://defygroup.ai/blog/ai-lead-generation-small-business/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Synthetic personas: where they help and where they mislead | Defy",
+   "url": "https://defygroup.ai/blog/synthetic-personas-audience-research/",
+   "published": "2026-11-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Answer engine optimization for small businesses | Defy",
+   "url": "https://defygroup.ai/blog/answer-engine-optimization-small-business/",
+   "published": "2026-11-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI governance for marketing teams: a policy people follow | Defy",
+   "url": "https://defygroup.ai/blog/ai-governance-marketing-teams/",
+   "published": "2026-11-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI email marketing for small businesses: send fewer, better | Defy",
+   "url": "https://defygroup.ai/blog/ai-email-marketing-small-business/",
+   "published": "2026-11-20",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Generative engine optimization: brand accuracy in AI answers | Defy",
+   "url": "https://defygroup.ai/blog/generative-engine-optimization-enterprise-brand-accuracy/",
+   "published": "2026-11-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI CRM for small business: what it does and when to switch | Defy",
+   "url": "https://defygroup.ai/blog/ai-crm-small-business/",
+   "published": "2026-11-26",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Model Context Protocol for marketing: a safe setup guide | Defy",
+   "url": "https://defygroup.ai/blog/model-context-protocol-marketing-data/",
+   "published": "2026-11-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI workflow automation for small business marketing | Defy",
+   "url": "https://defygroup.ai/blog/ai-workflow-automation-small-business-marketing/",
+   "published": "2026-12-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Enterprise AI in marketing: why spend outruns returns | Defy",
+   "url": "https://defygroup.ai/blog/enterprise-ai-marketing-returns-gap/",
+   "published": "2026-12-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI shopping agents: is your small online store ready? | Defy",
+   "url": "https://defygroup.ai/blog/prepare-small-online-store-ai-shopping-agents/",
+   "published": "2026-12-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Zero-click search: reading AI clicks in Search Console | Defy",
+   "url": "https://defygroup.ai/blog/ai-overviews-zero-click-search-console/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

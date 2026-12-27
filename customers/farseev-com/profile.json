@@ -1,0 +1,114 @@
+{
+  "slug": "farseev-com",
+  "brand": "Prof. Aleks Farseev",
+  "brand_terms": [
+    "prof. aleks farseev"
+  ],
+  "one_line": "AI news explained by Prof. Aleks Farseev, founder and CEO of SOMIN and AI researcher.",
+  "site_url": "https://farseev.com",
+  "languages": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "hi",
+    "id",
+    "ms",
+    "vi",
+    "th",
+    "fil",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "ru",
+    "ar"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "AI and marketing",
+    "audience": "marketing leaders and people following AI"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "Speaking",
+      "url": "https://farseev.com/"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "Prof. Aleks Farseev",
+    "role": "Founder and CEO of SOMIN",
+    "url": "https://farseev.com/"
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/personal-website",
+    "branch": "main",
+    "platform": "other-markdown",
+    "url_pattern": "/blog/{slug}/",
+    "file_pattern": "blog/{slug}/index.html",
+    "blog_path": "/blog/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://farseev.com/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Write content/blog/<slug>.txt in the format described at the top of tools/build_blog.py, run python3 tools/build_blog.py, then tools/i18n.py extract, todo, merge and build for every language in i18n/. tools/check_site.py must pass. The articles speak as Aleks: no invented quotes, anecdotes or personal claims."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "no workspace confirmed for this site yet"
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:farseev.com",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "",
+    "trends_industry_terms": [
+      "AI news",
+      "generative AI",
+      "AI in marketing"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice"
+    ]
+  }
+}

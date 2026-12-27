@@ -1,0 +1,963 @@
+{
+ "articles": [
+  {
+   "title": "AI-Generated Ad Creatives: Score Before You Spend | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ad-creatives-at-scale-prescore/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Affordable Social Media Management Tools: The Cost Math | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/affordable-social-media-management-ai/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Google AI Mode Ads: Should Small Sellers Test Them? | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ai-mode-ads-chatgpt-ads-new-channels/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO Traffic Dropping? How to Shift From SEO to GEO | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ai-overviews-branded-queries-seo-traffic/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Does AI-Generated Social Content Get Throttled? | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ai-slop-brand-content-standout/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Amazon AI Ads Agent: What Sellers Should Hand to AI | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/amazon-ads-agent-sellers/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Do Backlinks Still Matter? ChatGPT Favors Primary Sources | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/backlinks-vs-primary-sources-chatgpt-citations/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ChatGPT Traffic Tracking After UTM Tags Disappear | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/chatgpt-utm-ai-referral-measurement/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "2026 Content Marketing Trends: Primary Sources Win in AI | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/content-marketing-trends-2026-primary-sources/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "De Minimis Ended: How Chinese Sellers Can Build a Brand | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/de-minimis-end-brand-independent-site/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Ecommerce Video Production: Reusable Assets for Less | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ecommerce-video-production-ai-cost/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "LinkedIn for Factories: Owner Posts Beat Trade Show Cards | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/factory-founder-linkedin-thought-leadership/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Website GEO: Get ChatGPT to List You as a Supplier | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/factory-website-geo-chatgpt-supplier/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "GEO for small businesses: what works and what's hype | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/geo-pymes-que-funciona/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Global Ecommerce Strategy: Why Small Sellers Do Less | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/global-ecommerce-operations-less-is-more/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Ad Budget Allocation Across Platforms: A 4-Step Plan | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/google-ads-channel-prioritization-budget/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "2026 Google SEO Trends: 5 Things Sellers Should Watch | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/google-spam-update-seo-trends-cross-border/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to Reduce Cart Abandonment in the AI Cart Era | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/google-universal-cart-cart-abandonment/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Black Friday AI Shopping Assistants: Seller Prep Checklist | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/holiday-2026-ai-shopping-agents/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How Often to Post on Instagram: A Brand Consistency Plan | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/instagram-algorithm-posting-consistency/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Brand Localization for the US Market: Beyond Translation | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/localization-not-translation-brand-premium/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Localized Marketing: 5 Frameworks for US Social Content | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/localized-social-content-frameworks/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Made-in-China Brand Story: Content Localization Guide | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/made-in-china-story-localized-thought-leadership/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to Measure Social Media Campaigns (No Analyst Needed) | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/medir-campanas-redes-sociales-pymes/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta Advantage+ Targeting: Find the Right US Customers | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/meta-advantage-plus-targeting-smb/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What Social Media Algorithms Reward Now: A Brand Guide | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/overseas-social-algorithms-thought-leadership/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Google Business Profile: a local kit for small businesses | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/perfil-empresa-google-redes-pymes/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI advertising for small businesses: what to automate | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/publicidad-ia-pymes-meta-muse/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Reduce Marketing Costs With AI Without Losing Quality | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/reduce-marketing-costs-ai-smes/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO vs AEO vs GEO: The Difference, Explained for Exporters | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/seo-aeo-geo-explained-chinese-exporters/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Learn SEO Yourself: A Free 12-Week Plan for Exporters | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/seo-aeo-geo-learning-path-exporters/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO + GEO Strategy for DTC Stores: Your Traffic Anchor | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/seo-geo-dual-engine-independent-site/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Best SEO Tools for Small Business in the AI Search Era | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/seo-tools-buying-guide-ai-search/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Algorithms 2026: Facebook & Instagram Ranking | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/social-algorithms-explained-facebook-instagram/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "TikTok Shop vs. SHEIN: Picking Your US Sales Channels | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/tiktok-shop-shein-channel-mix/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "TikTok Shop US Videos: The Small-Creator, High-Volume Play | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/tiktok-shop-us-small-creators-video/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Trade Show Marketing: Turn Canton Fair Buzz Into Leads | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/trade-show-to-search-social-assets/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI-Citable Content: A Checklist for US Buyer Research | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/us-buyers-ai-research-citable-content/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How US Shoppers Find Products: Get Found on the AI Shelf | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/us-shoppers-ai-shelf-discovery/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI brand visibility: does ChatGPT recommend you? | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/visibilidad-marca-ia-pymes/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Ad Tools for Small Business: Meta Muse, X Lift & More | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-ad-tools-small-business-compared/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Shopping Assistants: How Small Brands Get Recommended | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-shelf-small-brands-shopping-assistants/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Best Time to Post on Social Media in 2026: Find Yours | ToucHigh",
+   "url": "https://touchigh.ai/blog/best-time-to-post-2026/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Thought Leadership for Manufacturers Selling to the US | ToucHigh",
+   "url": "https://touchigh.ai/blog/chinese-manufacturers-founder-thought-leadership/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Content Creation Tools for SEO: A Workflow AI Will Cite | ToucHigh",
+   "url": "https://touchigh.ai/blog/content-ai-engines-cite-workflow/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Digital Advertising KPIs for Small Business: 3 That Matter | ToucHigh",
+   "url": "https://touchigh.ai/blog/digital-advertising-kpis-small-business/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Algorithm Changes: Facebook's New Controls | ToucHigh",
+   "url": "https://touchigh.ai/blog/facebook-algorithm-controls-small-business/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO, AEO and GEO for Ecommerce Brands Selling Into the US | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-to-brand-seo-aeo-geo-us/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Landing Page Conversion Rate: Fixes for AI-Era Searches | ToucHigh",
+   "url": "https://touchigh.ai/blog/landing-pages-ai-era-search-traffic/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Lead Generation Strategies for Small Business (2026) | ToucHigh",
+   "url": "https://touchigh.ai/blog/lead-generation-strategy-first-outbound/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Affordable Marketing for Small Business Under $500/Month | ToucHigh",
+   "url": "https://touchigh.ai/blog/lean-marketing-stack-smes-under-500/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "LinkedIn Engagement Strategy After the AI Slop Crackdown | ToucHigh",
+   "url": "https://touchigh.ai/blog/linkedin-ai-slop-b2b-engagement/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Measure Influencer Marketing ROI on TikTok Shop | ToucHigh",
+   "url": "https://touchigh.ai/blog/measure-influencer-roi-tiktok-shop/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Increase Social Media Engagement Before You Hit Post | ToucHigh",
+   "url": "https://touchigh.ai/blog/predict-social-engagement-before-publishing/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO Best Practices for AI Overviews and AI Mode in 2026 | ToucHigh",
+   "url": "https://touchigh.ai/blog/seo-best-practices-ai-overviews-ai-mode/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Metrics That Matter for Small Businesses | ToucHigh",
+   "url": "https://touchigh.ai/blog/social-media-metrics-that-matter-smes/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Management for Small Business in 2 Hours | ToucHigh",
+   "url": "https://touchigh.ai/blog/social-media-system-for-busy-founders/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Threads SEO: Do Social Posts Get You Cited by AI? | ToucHigh",
+   "url": "https://touchigh.ai/blog/social-posts-ai-citations-threads-seo/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Authentic Content Marketing: Lessons From Temu's Purge | ToucHigh",
+   "url": "https://touchigh.ai/blog/temu-fake-influencers-authentic-brand-voice/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "TikTok Ads for Small Business: A 30-Day Test Plan | ToucHigh",
+   "url": "https://touchigh.ai/blog/tiktok-ads-playbook-small-advertisers/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Post-Purchase Survey for AI Attribution: Count ChatGPT Sales | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ai-attribution-post-purchase-survey/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "robots.txt for AI Crawlers: OAI-SearchBot, GPTBot, Google-Extended | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ai-crawlers-robots-txt-b2b-website/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Break-Even ACoS, TACoS and ROAS for Amazon Sellers | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/amazon-break-even-acos-tacos/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Amazon Search Term Report: Negative Keywords Routine | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/amazon-search-term-report-negative-keywords/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "First Amazon Sponsored Products Campaign: Setup Guide | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/amazon-sponsored-products-first-campaign/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ChatGPT Supplier Audit: Does AI Recommend Your Factory? | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/chatgpt-supplier-shortlist-audit/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Schema Markup for Factory Websites: What to Add | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/factory-website-schema-markup/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "GA4 AI Assistant Channel Group: Setup and Gaps Explained | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/ga4-ai-assistant-channel/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Instagram SEO: Get Posts Found on Instagram and Google | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/instagram-seo-google-search-posts/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Instagram Trial Reels: A Testing Plan for Small Brands | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/instagram-trial-reels-small-brands/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Overviews and AI Mode in Search Console: How to Measure | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/search-console-ai-overviews-ai-mode-traffic/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Brand Entity SEO for Chinese Brands in the US: A Guide | ToucHigh",
+   "url": "https://touchigh.ai/blog/en/us-brand-entity-chinese-brands-google-ai/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI SEO vs GEO vs AEO: Which One to Pay For | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-seo-vs-geo-vs-aeo/",
+   "published": "2026-12-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Video SEO for AI Overviews: Small Channels Get Cited | ToucHigh",
+   "url": "https://touchigh.ai/blog/youtube-ai-overviews-video-citations/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing for Manufacturers: A 3-Hour Week for Owners | ToucHigh",
+   "url": "https://touchigh.ai/blog/marketing-for-manufacturers-owner-time/",
+   "published": "2026-12-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Production Cost: What It Really Costs | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-video-production-cost-real-numbers/",
+   "published": "2026-12-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Ballroom Dance Academy: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/ballroom-dance-academy-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Caltex Malaysia: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/caltex-malaysia-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Fujifilm UK: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/fujifilm-uk-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How Distributors Vet a Chinese Supplier Before Contact | ToucHigh",
+   "url": "https://touchigh.ai/blog/how-distributors-vet-chinese-suppliers/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses inDrive Philippines: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/indrive-philippines-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Pepsi India: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/pepsi-india-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Reassured: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/reassured-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses SM Universe: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/sm-universe-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Thomson Medical: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/thomson-medical-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ToucHigh analyses Tim Hortons Singapore: 3 audiences, 3 pain points, 3 campaign ideas | ToucHigh",
+   "url": "https://touchigh.ai/blog/tim-hortons-singapore-case-study/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Management in 2026: How the Job Changed | ToucHigh",
+   "url": "https://touchigh.ai/blog/social-media-management-2026/",
+   "published": "2026-12-25",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO for Manufacturers: 10 Pages Every Factory Site Needs | ToucHigh",
+   "url": "https://touchigh.ai/blog/seo-for-manufacturers-factory-website-pages/",
+   "published": "2026-12-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Hootsuite Alternative 2026: Dashboard or AI Agent? | ToucHigh",
+   "url": "https://touchigh.ai/blog/hootsuite-alternatives-ai-agents/",
+   "published": "2027-01-01",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Marketing Budget 2027: How Much and Where | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-marketing-budget-2027/",
+   "published": "2027-01-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "MCP Server for Social Media, Explained Simply | ToucHigh",
+   "url": "https://touchigh.ai/blog/what-is-a-social-media-mcp-server/",
+   "published": "2027-01-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Export Marketing: Owner, Hire or Agency? | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-owner-marketing-hire-or-agency/",
+   "published": "2027-01-12",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Google AI Mode Cuts Clicks: Inside a 1,100-User Test | ToucHigh",
+   "url": "https://touchigh.ai/blog/google-ai-mode-clicks-study/",
+   "published": "2027-01-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to Find Distributors Abroad: Be Found First | ToucHigh",
+   "url": "https://touchigh.ai/blog/how-to-find-distributors-abroad/",
+   "published": "2027-01-19",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Video Marketing Statistics 2026 for Small Teams | ToucHigh",
+   "url": "https://touchigh.ai/blog/video-marketing-statistics-small-teams/",
+   "published": "2027-01-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "China Plus One: How Chinese Factories Keep Buyers | ToucHigh",
+   "url": "https://touchigh.ai/blog/china-plus-one-keep-overseas-buyers/",
+   "published": "2027-01-26",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Ads: Reinvest the Savings in Testing | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-video-cheaper-test-more/",
+   "published": "2027-01-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Chinese New Year 2027: Keep Buyer Inquiries Warm | ToucHigh",
+   "url": "https://touchigh.ai/blog/chinese-new-year-2027-overseas-inquiries/",
+   "published": "2027-02-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Management: A 2-Slot Daily Reply Routine | ToucHigh",
+   "url": "https://touchigh.ai/blog/social-media-response-routine-small-team/",
+   "published": "2027-02-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Beyond Alibaba: How Factories Own Buyer Relationships | ToucHigh",
+   "url": "https://touchigh.ai/blog/beyond-alibaba-own-buyer-relationships/",
+   "published": "2027-02-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Management Tool Pricing vs AI Agents | ToucHigh",
+   "url": "https://touchigh.ai/blog/per-seat-social-software-ai-agents/",
+   "published": "2027-02-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Audits and Certifications as Marketing Proof | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-audit-certifications-trust-content/",
+   "published": "2027-02-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Postly MCP: Let an AI Agent Schedule Your Posts | ToucHigh",
+   "url": "https://touchigh.ai/blog/postly-mcp-ai-agent-publishing/",
+   "published": "2027-02-20",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "OEM & Private Label Manufacturer Website: What Buyers Want | ToucHigh",
+   "url": "https://touchigh.ai/blog/oem-private-label-manufacturer-website/",
+   "published": "2027-02-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Zero-Click Search in 2026: What to Measure Instead | ToucHigh",
+   "url": "https://touchigh.ai/blog/zero-click-search-what-to-measure/",
+   "published": "2027-02-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Generative Engine Optimization for Manufacturers: 30 Days | ToucHigh",
+   "url": "https://touchigh.ai/blog/geo-for-manufacturers-30-day-plan/",
+   "published": "2027-03-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Short-Form Video Marketing Plan for Small Teams | ToucHigh",
+   "url": "https://touchigh.ai/blog/short-form-video-plan-small-brand/",
+   "published": "2027-03-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Canton Fair 2027: Get Found Before Buyers Arrive | ToucHigh",
+   "url": "https://touchigh.ai/blog/canton-fair-2027-get-found-before-the-show/",
+   "published": "2027-03-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Ads: What US Consumers Accept in 2026 | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-generated-ads-consumer-trust/",
+   "published": "2027-03-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Trade Show Follow-Up: A 14-Day Plan for Factories | ToucHigh",
+   "url": "https://touchigh.ai/blog/trade-show-follow-up-14-days/",
+   "published": "2027-03-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Agent Marketing for Social: What's Real in 2026 | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-agents-social-media-whats-real/",
+   "published": "2027-03-20",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Answer Engine Optimization for B2B Manufacturers | ToucHigh",
+   "url": "https://touchigh.ai/blog/answer-engine-optimization-b2b-distributor-questions/",
+   "published": "2027-03-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Buffer vs Hootsuite: MCP Connectors Compared | ToucHigh",
+   "url": "https://touchigh.ai/blog/buffer-vs-hootsuite-mcp/",
+   "published": "2027-03-28",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "B2B Case Study Template for Manufacturers | ToucHigh",
+   "url": "https://touchigh.ai/blog/b2b-case-study-template-manufacturers/",
+   "published": "2027-03-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Model Context Protocol: An MCP Marketing Stack | ToucHigh",
+   "url": "https://touchigh.ai/blog/mcp-marketing-stack-small-team/",
+   "published": "2027-04-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "LinkedIn B2B Marketing for Factory Sales Teams | ToucHigh",
+   "url": "https://touchigh.ai/blog/linkedin-b2b-marketing-factory-sales-team/",
+   "published": "2027-04-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "llms.txt in 2026: Is It Worth the Effort? | ToucHigh",
+   "url": "https://touchigh.ai/blog/llms-txt-worth-it/",
+   "published": "2027-04-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Tariffs and Landed Cost: How Factories Talk to Buyers | ToucHigh",
+   "url": "https://touchigh.ai/blog/landed-cost-tariffs-talking-to-buyers/",
+   "published": "2027-04-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Video SEO: Chapters, Timestamps and AI Citations | ToucHigh",
+   "url": "https://touchigh.ai/blog/youtube-chapters-timestamps-ai-citations/",
+   "published": "2027-04-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Prove Product Quality: QC Videos, Test Reports, Honest Specs | ToucHigh",
+   "url": "https://touchigh.ai/blog/prove-product-quality-end-customers/",
+   "published": "2027-04-20",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "UGC Ads vs AI Avatar Video: Where Each Wins | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-avatars-vs-real-ugc-ads/",
+   "published": "2027-04-25",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Distributor Marketing: The Sales Kit Partners Need | ToucHigh",
+   "url": "https://touchigh.ai/blog/distributor-marketing-sales-kit/",
+   "published": "2027-04-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social Media Automation: 6 Guardrails for AI Agents | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-agent-social-posting-guardrails/",
+   "published": "2027-05-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "B2B Lead Generation for Manufacturers: Inbound + Outbound | ToucHigh",
+   "url": "https://touchigh.ai/blog/b2b-lead-generation-manufacturers/",
+   "published": "2027-05-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to Rank in ChatGPT: Get on \"Best Of\" Lists | ToucHigh",
+   "url": "https://touchigh.ai/blog/best-of-listicles-ai-citations/",
+   "published": "2027-05-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Tour Video: How to Make One Buyers Trust | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-tour-video-buyer-trust/",
+   "published": "2027-05-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Ads From Product Photos on Meta | ToucHigh",
+   "url": "https://touchigh.ai/blog/meta-ai-video-from-product-photos/",
+   "published": "2027-05-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Multilingual Website for Exporters: Which Languages First | ToucHigh",
+   "url": "https://touchigh.ai/blog/multilingual-website-exporters-which-languages/",
+   "published": "2027-05-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Generator Content: YouTube's AI Slop Rules | ToucHigh",
+   "url": "https://touchigh.ai/blog/youtube-ai-slop-rules-brands/",
+   "published": "2027-05-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "B2B Reviews and References for Manufacturers | ToucHigh",
+   "url": "https://touchigh.ai/blog/b2b-reviews-references-manufacturers/",
+   "published": "2027-05-25",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Answer Engine Optimization Checklist for US Stores | ToucHigh",
+   "url": "https://touchigh.ai/blog/chatgpt-product-recommendations-aeo/",
+   "published": "2027-05-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Export Marketing ROI: From Inquiry to Container | ToucHigh",
+   "url": "https://touchigh.ai/blog/export-marketing-roi-inquiry-to-container/",
+   "published": "2027-06-01",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Video Generator for Marketing: How to Choose | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-video-generator-after-the-hype/",
+   "published": "2027-06-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Factory Owner Marketing: Keep, Delegate, Automate With AI | ToucHigh",
+   "url": "https://touchigh.ai/blog/factory-owner-weekly-marketing-hour-ai/",
+   "published": "2027-06-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Perplexity SEO: What Research Says Gets Pages Cited | ToucHigh",
+   "url": "https://touchigh.ai/blog/perplexity-seo-get-cited/",
+   "published": "2027-06-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Video Marketing With AI: A Hybrid Human Workflow | ToucHigh",
+   "url": "https://touchigh.ai/blog/hybrid-human-ai-video-workflow/",
+   "published": "2027-06-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Search Visibility KPI: Track Citation Rate | ToucHigh",
+   "url": "https://touchigh.ai/blog/ai-citation-rate-kpi/",
+   "published": "2027-06-28",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

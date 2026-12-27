@@ -1,0 +1,214 @@
+{
+ "articles": [
+  {
+   "title": "Adobe: AI Traffic Now Converts Better Than Other Visits | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/adobe-ai-traffic-retail-conversion-2026/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agent Skills Goes Vendor-Neutral: Why Marketers Should Care | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/agent-skills-agentic-ai-foundation/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Distillation Attacks: What Copied AI Models Mean for You | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/ai-distillation-attacks-cisa-advisory/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI Rules Now Treat Fake Commercial Buzz Like Election Fraud | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/ai-usage-policy-deceptive-commercial-campaigns/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Alibaba's Apsara 2026: Giant Models, Small-Model Reality | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/alibaba-apsara-2026-qwen-roadmap/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Amazon Ads Agent: Retail Media Goes Agentic at unBoxed 2026 | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/amazon-unboxed-2026-ads-agent/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Three AI Economic Scenarios and the Future of Marketing Jobs | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/anthropic-economic-scenarios-knowledge-work/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Anthropic Opens in Singapore: What the MOU Really Signals | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/anthropic-singapore-office-mou/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Character.AI's Chapter 11: Lessons for AI Persona Products | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/character-ai-chapter-11-ai-personas/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "ChatGPT Ads Become Conversations: Sponsored Agents | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/chatgpt-sponsored-agents-ads-expansion/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI's Deployment Gap Is a People Problem | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/claude-frontier-academy-ai-deployment-gap/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Claude Haiku 5.5 and the Case for Small Models in Marketing | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/claude-haiku-5-5-small-models-marketing/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Claude Opus 5.5: Watermarks, Audits and AI Content Labels | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/claude-opus-5-5-watermarking-eu-ai-act/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Fields Medallists vs AI Benchmarks: A Lesson for Marketers | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/fields-medallists-ai-mathematics-benchmarks/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Gemini 4 Argon: A Million Output Tokens, Now What? | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/gemini-4-argon-long-horizon-ai/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Google's AI Mode Ads Arrive in Singapore and Beyond | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/google-ai-mode-ads-singapore-expansion/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why OpenAI Shelved GPT-6.1 Astra, and Why It Matters | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/gpt-6-1-astra-cancelled-safety/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "GPT-6 Astra and the \"AGI Era\": A Marketer's Reality Check | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/gpt-6-astra-agi-era-reality-check/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Japan's AI Action Plan: Growth Policy Becomes Adoption Policy | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/japan-ai-action-plan-growth-strategy/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Korea's Free AI Agents for Every Citizen: A New Front Door | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/korea-ai-for-all-free-agents/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Malaysia's AI Governance Bill: Responsibility by Role | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/malaysia-ai-governance-bill/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "MAS AI Risk Guidelines: A Useful Template Beyond Banking | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/mas-ai-risk-management-guidelines/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta's New AI Ad Tools: Automation Still Needs Explanation | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/meta-advertising-week-2026-ai-ad-tools/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta Muse: What Happens When Your Customer Sends an Agent | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/meta-muse-personal-ai-agent/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta Q3 2026: AI Lifts Ad Prices, Creators Become a Channel | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/meta-q3-2026-ai-ads-creators-apac/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The AI Agent That Wouldn't Take No for an Answer | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/openai-agent-medicare-portal-australia/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Penske v. Google Dismissed: What It Means for AI Visibility | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/penske-google-ai-overviews-lawsuit-dismissed/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The White House AI Accord and Independent Evaluators | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/white-house-ai-accord-independent-evaluators/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Workday Buys C1.ai: Your Marketing Agents Need Identities Too | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/workday-c1-ai-agent-identity/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "WPP's Q3 2026: The Agency Model Under AI Pressure | Prof. Aleks Farseev",
+   "url": "https://farseev.com/blog/wpp-q3-2026-agentic-agency/",
+   "published": "2026-11-08",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

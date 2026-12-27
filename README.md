@@ -1,1 +1,22 @@
 # seo-control
+
+Settings, past topics and run status for the weekly articles on seven websites.
+This repository is public. Never put Search Console, Analytics or keyword figures, keys, or messages in it.
+
+| Folder | What it holds |
+|---|---|
+| `customers/<site>/profile.json` | Settings for one site: repository, address pattern, languages, rules |
+| `customers/<site>/history.json` | Every article already published, so no topic repeats |
+| `customers/<site>/queue.json` | Which new pages have been sent to Google |
+| `runs/<Monday date>/status.json` | How far that week's run got, site by site |
+
+## status.json
+
+One file per week, named after the Monday the articles are dated from.
+
+```json
+{"week_of": "2027-01-04", "started": "2027-01-03T21:00:00+08:00", "offline_alert_sent": false,
+ "sites": {"somin-ai": {"state": "published", "updated": "2027-01-03T22:10:00+08:00", "urls": [], "problem": ""}}}
+```
+
+`state` is `waiting`, `working`, `published` or `blocked`. A site marked `working` and updated less than 2.5 hours ago belongs to a run that is still going.

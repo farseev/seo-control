@@ -1,0 +1,1138 @@
+{
+ "articles": [
+  {
+   "title": "How do Google and Meta smart bidding algorithms differ?",
+   "url": "https://somin.ai/blog/a-comparative-analysis-of-meta-and-google-smart-bidding-algorithms-optimizing-digital-advertising/",
+   "published": "2024-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you optimise ads on Meta and TikTok? A step-by-step process",
+   "url": "https://somin.ai/blog/mastering-ad-optimization-in-the-dynamic-world-of-digital-advertising-a-strategic-guide-for-meta-and-tiktok-platforms/",
+   "published": "2024-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social listening tools: what they do and how to choose one",
+   "url": "https://somin.ai/blog/social-listening-tools-the-essential-guide-for-marketers-in-2024/",
+   "published": "2024-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SOMONITOR joins the first batch of Singapore's GenAI Sandbox",
+   "url": "https://somin.ai/blog/somonitor-joins-the-elite-genai-sandbox-backed-by-singapores-visionary-ai-investment/",
+   "published": "2024-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How can LLM-backed startups stay defensible enough to win VC investment?",
+   "url": "https://somin.ai/blog/unlocking-vc-investment-the-key-element-for-large-language-model-backed-startups/",
+   "published": "2024-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Which social media advertising metrics matter, and how do you optimise them?",
+   "url": "https://somin.ai/blog/an-expert-guide-to-social-media-advertising-key-metrics-and-strategies-for-effective-optimization/",
+   "published": "2024-10-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How can businesses use large language models beyond chatbots?",
+   "url": "https://somin.ai/blog/expanding-horizons-leveraging-large-language-models-for-business-innovation-beyond-chatbots/",
+   "published": "2024-10-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do ad costs fluctuate, and how can you stabilise them?",
+   "url": "https://somin.ai/blog/mastering-the-fluctuations-strategies-for-stabilizing-ad-costs-in-the-current-market/",
+   "published": "2024-10-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the AIDA model? The 4 stages, with examples and templates",
+   "url": "https://somin.ai/blog/a-beginners-guide-to-the-aida-marketing-model-how-to-attract-and-convert-customers/",
+   "published": "2025-01-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How is AI changing competitor and audience research? Lessons from Marketing Mondays",
+   "url": "https://somin.ai/blog/ai-digital-marketing-competitor-audience-research/",
+   "published": "2025-05-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SOMIN named among Echelon 2025's Top 10 Startups",
+   "url": "https://somin.ai/blog/somin-named-among-echelon-2025s-top-10-startups/",
+   "published": "2025-07-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Persona, tension, angle, story: an AI copywriting framework that works",
+   "url": "https://somin.ai/blog/ai-copywriting-framework-persona-tension-angle-story/",
+   "published": "2026-01-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SOMIN joins Meta's Llama Incubator in Singapore",
+   "url": "https://somin.ai/blog/somin-joins-metas-llama-incubator-to-power-ai-driven-creative-diversification/",
+   "published": "2026-01-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Is SEO dead? How brands stay visible when AI agents search for buyers",
+   "url": "https://somin.ai/blog/the-end-of-seo-how-to-survive-the-rise-of-the-agentic-web/",
+   "published": "2026-01-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why is explainable AI becoming a B2B sales advantage?",
+   "url": "https://somin.ai/blog/from-opaque-to-open-why-explainable-ai-is-the-new-b2b-sales-advantage/",
+   "published": "2026-02-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why did the generalist agency model collapse in 2026?",
+   "url": "https://somin.ai/blog/the-strategic-pivot-why-the-generalist-agency-model-collapsed-in-2026/",
+   "published": "2026-02-19",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Authentic content with AI: why imperfect posts win and how to stay human",
+   "url": "https://somin.ai/blog/authentic-content-with-ai-why-imperfect-posts-win/",
+   "published": "2026-02-26",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How can brands close the AI trust gap with consumers?",
+   "url": "https://somin.ai/blog/bridging-the-ai-trust-gap-why-creative-variety-and-personal-connection-define-the-future/",
+   "published": "2026-03-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Content localisation in Asia is not translation: three market lessons",
+   "url": "https://somin.ai/blog/content-localisation-in-asia-is-not-translation/",
+   "published": "2026-03-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What does Meta's Manus acquisition mean for digital advertising and agencies?",
+   "url": "https://somin.ai/blog/the-agentic-shift-meta-manus-ai-and-the-future-of-digital-advertising/",
+   "published": "2026-04-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency pitch competitor research: how to win new business with data",
+   "url": "https://somin.ai/blog/agency-pitch-competitor-research-win-new-business-with-data/",
+   "published": "2026-04-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do 94% of AI marketing strategies fail at integration?",
+   "url": "https://somin.ai/blog/the-integration-gap-why-94-percent-of-ai-marketing-strategies-fail/",
+   "published": "2026-04-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you solve Meta's creative differentiation problem at scale?",
+   "url": "https://somin.ai/blog/automating-creative-differentiation-solving-the-meta-algorithmic-bottleneck-with-mindfuse/",
+   "published": "2026-05-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to measure AI ROI in agencies: hours, pitches and revenue",
+   "url": "https://somin.ai/blog/how-to-measure-ai-roi-in-agencies/",
+   "published": "2026-05-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How is agentic AI changing global beverage strategy in the cola wars?",
+   "url": "https://somin.ai/blog/the-new-era-of-global-beverage-strategy-how-agentic-ai-redefines-the-cola-wars/",
+   "published": "2026-06-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do isolated marketing tools cost more than they earn?",
+   "url": "https://somin.ai/blog/the-hidden-drain-on-modern-marketing-why-isolated-tools-cost-more-than-they-earn/",
+   "published": "2026-07-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency proprietary data: why category data beats a better prompt",
+   "url": "https://somin.ai/blog/agency-proprietary-data-why-category-data-beats-a-better-prompt/",
+   "published": "2026-07-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SEO, AEO and GEO: how do brands get discovered in AI answers?",
+   "url": "https://somin.ai/blog/beyond-page-one-the-new-rules-of-brand-discovery-in-the-age-of-ai/",
+   "published": "2026-07-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Competitor ad analysis by market: finding whitespace in each country",
+   "url": "https://somin.ai/blog/competitor-ad-analysis-by-market-finding-whitespace/",
+   "published": "2026-07-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agency business model in the AI era: from retainers to agents",
+   "url": "https://somin.ai/blog/agency-business-model-ai-from-retainers-to-agents/",
+   "published": "2026-08-12",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is agentic commerce, and how do brands get chosen by AI shopping agents?",
+   "url": "https://somin.ai/blog/beyond-the-click-thriving-in-the-era-of-agentic-commerce/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How can AI localise a global brand's message? Lessons from Land Rover Defender",
+   "url": "https://somin.ai/blog/beyond-the-grid-how-ai-is-rewriting-the-global-playbook-for-land-rover/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do Meta's AI connectors let outside AI agents work in your ad account?",
+   "url": "https://somin.ai/blog/breaking-the-walls-metas-strategic-shift-toward-open-ai-connectors/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you choose an AI marketing agency that actually delivers growth?",
+   "url": "https://somin.ai/blog/how-to-choose-an-ai-marketing-agency-that-actually-delivers-growth/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do advertisers adapt when Meta's AI replaces the media buyer?",
+   "url": "https://somin.ai/blog/meta-replaced-your-media-buyer-with-ai-how-to-survive-the-automation-takeover/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why are proprietary agency AI platforms a risk for brands?",
+   "url": "https://somin.ai/blog/the-agency-ai-trap-why-proprietary-platforms-are-billion-dollar-paperweights/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is agentic AI in marketing, and how is it different from automation?",
+   "url": "https://somin.ai/blog/the-agentic-era-of-marketing-from-static-automation-to-real-time-reasoning/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why is your go-to-market strategy failing, and how do you fix it?",
+   "url": "https://somin.ai/blog/the-architecture-of-failure-why-your-go-to-market-strategy-is-broken-and-how-to-fix-it/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Will AI agents like Manus replace dashboard SaaS in marketing?",
+   "url": "https://somin.ai/blog/the-autonomous-agent-era-metas-manus-acquisition-and-the-death-of-dashboard-saas/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What did the Fable 5 shutdown reveal about Asia's AI platform risk?",
+   "url": "https://somin.ai/blog/the-day-the-mind-went-dark-washington-just-exposed-asias-massive-ai-blind-spot/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What happens to billable hours when AI agents run marketing execution?",
+   "url": "https://somin.ai/blog/the-death-of-the-delivery-hour-why-strategic-brilliance-is-marketings-new-currency/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why should an agency pitch sell strategic intelligence instead of content?",
+   "url": "https://somin.ai/blog/the-evolution-of-the-agency-pitch-why-strategic-intelligence-must-replace-content-execution/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why does AI integration matter more than model intelligence in 2026?",
+   "url": "https://somin.ai/blog/the-great-ai-realignment-why-intelligence-is-taking-a-backseat-to-integration-in-2026/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What can Meta's Manus agent do for performance marketers, and where does it fail?",
+   "url": "https://somin.ai/blog/the-rise-of-autonomous-agents-in-performance-marketing-analyzing-metas-usdollar2b-manus-ai-investment/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the AI shadow ledger, and why does AI governance protect brand trust?",
+   "url": "https://somin.ai/blog/the-shadow-ledger-why-ai-governance-defines-modern-brand-trust-and-enterprise-revenue/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why does your marketing stack need data foundations before AI agents?",
+   "url": "https://somin.ai/blog/the-silent-cracks-in-the-ai-facade-why-your-marketing-stack-needs-a-data-revolution/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How is AI changing the role of the marketing scientist?",
+   "url": "https://somin.ai/blog/the-strategic-translator-how-ai-is-redefining-the-marketing-scientist/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why isn't more AI-generated content making campaigns better?",
+   "url": "https://somin.ai/blog/why-more-ai-generated-marketing-content-is-not-making-your-campaigns-better/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why has AI changed product discovery in Southeast Asia but not buying decisions?",
+   "url": "https://somin.ai/blog/southeast-asias-ai-marketing-blind-spot-why-discovery-has-changed-but-buying-decisions-havent/",
+   "published": "2026-08-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Has open-source software made marketing mix modelling easy?",
+   "url": "https://somin.ai/blog/the-marketing-mix-modelling-barrier-did-not-disappear-it-relocated/",
+   "published": "2026-09-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Does a faster AI agent make better marketing decisions?",
+   "url": "https://somin.ai/blog/a-faster-agent-is-not-the-same-thing-as-a-smarter-one/",
+   "published": "2026-09-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Context engineering for marketing: why the same prompt writes the same ad",
+   "url": "https://somin.ai/blog/context-engineering-for-marketing/",
+   "published": "2026-09-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why global brands need market-specific messaging in the AI age",
+   "url": "https://somin.ai/blog/why-global-brands-need-market-specific-messaging/",
+   "published": "2026-09-22",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "QA for AI marketing content: a practical checklist for brand teams",
+   "url": "https://somin.ai/blog/qa-for-ai-marketing-content-checklist/",
+   "published": "2026-09-23",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What should you do when a buyer says your price is too high?",
+   "url": "https://somin.ai/blog/when-a-buyer-says-your-price-is-too-high-check-your-story-first/",
+   "published": "2026-09-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Middle East travel marketing: personalising by market, from KSA to Kuwait",
+   "url": "https://somin.ai/blog/middle-east-travel-marketing-personalising-by-market/",
+   "published": "2026-09-25",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Generative engine optimisation: how brands get cited by AI answer engines",
+   "url": "https://somin.ai/blog/generative-engine-optimisation-how-brands-get-cited/",
+   "published": "2026-09-28",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why AI adoption in agencies stalls, and how to fix it",
+   "url": "https://somin.ai/blog/why-ai-adoption-in-agencies-stalls-and-how-to-fix-it/",
+   "published": "2026-09-29",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to build market personas from audience data and competitor ads",
+   "url": "https://somin.ai/blog/market-personas-from-audience-data-and-competitor-ads/",
+   "published": "2026-09-30",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What happens to brand loyalty when AI agents like Meta's Muse do the shopping?",
+   "url": "https://somin.ai/blog/your-next-customer-may-be-software-with-no-habits/",
+   "published": "2026-10-01",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to train junior marketers on AI: a playbook for team leads",
+   "url": "https://somin.ai/blog/how-to-train-junior-marketers-on-ai/",
+   "published": "2026-10-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agentic workflows for agencies: what to automate and what to keep human",
+   "url": "https://somin.ai/blog/agentic-workflows-for-agencies-what-to-automate/",
+   "published": "2026-10-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing tool sprawl: the hidden cost of too many AI tools",
+   "url": "https://somin.ai/blog/marketing-tool-sprawl-the-hidden-cost-of-too-many-ai-tools/",
+   "published": "2026-10-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Will AI replace agencies? An honest answer for agency leaders",
+   "url": "https://somin.ai/blog/will-ai-replace-agencies-an-honest-answer-for-agency-leaders/",
+   "published": "2026-10-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "APAC festive marketing calendar: localising content across markets",
+   "url": "https://somin.ai/blog/apac-festive-marketing-calendar-localising-content-across-markets/",
+   "published": "2026-10-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI content homogenisation: why every brand sounds the same",
+   "url": "https://somin.ai/blog/ai-content-homogenisation-why-every-brand-sounds-the-same/",
+   "published": "2026-10-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "MCP for marketing agencies: what changes in 2026 when AI reads live data",
+   "url": "https://somin.ai/blog/mcp-for-marketing-agencies-what-changes-in-2026/",
+   "published": "2026-10-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How should junior marketing roles change when AI writes the first draft?",
+   "url": "https://somin.ai/blog/who-reviews-the-machine-rebuilding-the-junior-marketing-role-for-the-ai-era/",
+   "published": "2026-10-08",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI hallucinations in marketing: how to check AI copy before it ships",
+   "url": "https://somin.ai/blog/ai-hallucinations-in-marketing-check-ai-copy-before-it-ships/",
+   "published": "2026-10-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to connect Claude to marketing data with MCP: a guide for agencies",
+   "url": "https://somin.ai/blog/connect-claude-to-marketing-data-with-mcp/",
+   "published": "2026-10-10",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Share of voice by market: reading one category four ways",
+   "url": "https://somin.ai/blog/share-of-voice-by-market-reading-one-category-four-ways/",
+   "published": "2026-10-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to measure social media influence beyond follower counts in 2026",
+   "url": "https://somin.ai/blog/how-to-measure-social-media-influence-beyond-follower-counts/",
+   "published": "2026-10-12",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The 2026 marketing operations stack: from dashboards to agents",
+   "url": "https://somin.ai/blog/marketing-operations-stack-2026-from-dashboards-to-agents/",
+   "published": "2026-10-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Pre-testing creative: how to predict ad performance before you spend",
+   "url": "https://somin.ai/blog/predict-ad-performance-before-you-spend-creative-pre-testing/",
+   "published": "2026-10-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Hyper-personalisation and privacy: personalise without being creepy",
+   "url": "https://somin.ai/blog/hyper-personalisation-and-privacy-without-being-creepy/",
+   "published": "2026-10-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do marketers trust their results less, even when dashboards look green?",
+   "url": "https://somin.ai/blog/marketing-confidence-gap-2027/",
+   "published": "2026-10-15",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social media algorithm changes 2026: what still drives organic reach",
+   "url": "https://somin.ai/blog/social-media-algorithm-changes-2026-what-drives-organic-reach/",
+   "published": "2026-10-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do GWI, Nielsen, Euromonitor and Milieu market their audience data?",
+   "url": "https://somin.ai/blog/how-audience-research-firms-market-their-data/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to research competitor ads in the Meta Ad Library: a step-by-step guide",
+   "url": "https://somin.ai/blog/how-to-research-competitor-ads-in-meta-ad-library/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you turn a social listening insight into a campaign brief?",
+   "url": "https://somin.ai/blog/how-to-turn-a-social-listening-insight-into-a-brief/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Social listening vs audience research vs ad optimisation: which do you need?",
+   "url": "https://somin.ai/blog/social-listening-vs-audience-research-vs-ad-optimisation/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What do ad optimisation platforms promise in their own ads?",
+   "url": "https://somin.ai/blog/what-do-ad-optimisation-platforms-advertise/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What do social listening tools post about? A content analysis of 18 vendors",
+   "url": "https://somin.ai/blog/what-do-social-listening-tools-post-about/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What gets B2B martech content engagement on LinkedIn?",
+   "url": "https://somin.ai/blog/what-gets-engagement-for-b2b-martech-on-linkedin/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is a consumer tension in marketing, and how do you find one?",
+   "url": "https://somin.ai/blog/what-is-a-consumer-tension-in-marketing/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is creative clickability, and can you predict it before spend?",
+   "url": "https://somin.ai/blog/what-is-creative-clickability/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is marketing whitespace, and how do you find it in a crowded category?",
+   "url": "https://somin.ai/blog/what-is-marketing-whitespace/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do ads in one category all look the same? Herd behaviour in advertising explained",
+   "url": "https://somin.ai/blog/why-do-ads-in-one-category-look-the-same/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why do marketers distrust AI insights, and how do you make them verifiable?",
+   "url": "https://somin.ai/blog/why-marketers-distrust-ai-insights/",
+   "published": "2026-10-18",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What can an AI social media manager agent run for you, and what should stay human?",
+   "url": "https://somin.ai/blog/ai-social-media-manager-agents-what-they-can-run/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AIDA copy templates for email, landing pages and social posts, with a worked example",
+   "url": "https://somin.ai/blog/aida-copywriting-templates-email-landing-page-social/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AIDA model examples for Spain and Latin America (modelo AIDA)",
+   "url": "https://somin.ai/blog/aida-model-spain-latin-america-examples/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What happens to the AIDA model when the buyer is an AI agent?",
+   "url": "https://somin.ai/blog/aida-model-when-the-buyer-is-an-ai-agent/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AIDA vs the marketing funnel vs AARRR vs See-Think-Do-Care: which model should you use?",
+   "url": "https://somin.ai/blog/aida-vs-marketing-funnel-aarrr-see-think-do-care/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Who is Prof. Aleks Farseev, SOMIN's founder, and what research is he known for?",
+   "url": "https://somin.ai/blog/aleks-farseev-somin-founder-and-research/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What are the big APAC shopping seasons in 2027, from 9.9 to 12.12?",
+   "url": "https://somin.ai/blog/apac-shopping-season-2027-mega-sale-calendar/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Which social listening tools suit agencies managing several client brands in 2027?",
+   "url": "https://somin.ai/blog/best-social-listening-tools-for-agencies-2027/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "When is Black Friday 2027, and how does it work in each market?",
+   "url": "https://somin.ai/blog/black-friday-2027-dates-by-market/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the difference between running the SOMIN brand deck skill with and without the SOMIN MCP connector?",
+   "url": "https://somin.ai/blog/brand-deck-skill-with-and-without-somin-mcp-connector/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta Ad Library vs Google Ads Transparency Center vs TikTok Creative Center: which should you use?",
+   "url": "https://somin.ai/blog/competitor-ad-libraries-compared-meta-google-tiktok/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you connect Meta's AI connectors (MCP) to Claude, ChatGPT or Manus?",
+   "url": "https://somin.ai/blog/connect-meta-ai-connectors-mcp-to-claude-chatgpt-manus/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How should you plan campaigns for Golden Week 2027 in Japan and China?",
+   "url": "https://somin.ai/blog/golden-week-2027-japan-china-marketing/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "GRIN vs Aspire vs CreatorIQ: how do you choose an influencer marketing platform in 2027?",
+   "url": "https://somin.ai/blog/grin-vs-aspire-vs-creatoriq-influencer-platforms/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do agencies measure client content ROI with AI tools?",
+   "url": "https://somin.ai/blog/how-agencies-measure-client-content-roi-with-ai/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you choose a brand analysis and positioning agency, and run the agency pitch?",
+   "url": "https://somin.ai/blog/how-to-choose-a-brand-positioning-agency-and-run-the-pitch/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you choose an influencer marketing agency? A selection checklist",
+   "url": "https://somin.ai/blog/how-to-choose-an-influencer-marketing-agency/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you know if AI is actually improving your campaigns?",
+   "url": "https://somin.ai/blog/is-ai-improving-your-campaigns-holdouts-incrementality/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How did Keeta enter Hong Kong? A competitive content analysis",
+   "url": "https://somin.ai/blog/keeta-hong-kong-competitive-content-analysis/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the 2027 marketing calendar for Korea, from Seollal to Chuseok?",
+   "url": "https://somin.ai/blog/korea-marketing-calendar-2027/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the Marketing Mondays plugin for Claude, and what does it do?",
+   "url": "https://somin.ai/blog/marketing-mondays-plugin-for-claude-explained/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Biblioteca de Anúncios da Meta: how do you analyse competitors in Brazil?",
+   "url": "https://somin.ai/blog/meta-ad-library-brazil-guide/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta Werbebibliothek: how do you analyse competitor ads in Germany and the EU?",
+   "url": "https://somin.ai/blog/meta-ad-library-germany-eu-guide/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How do you use the Meta Ad Library (메타 광고 라이브러리) to research competitors in Korea?",
+   "url": "https://somin.ai/blog/meta-ad-library-korea-guide/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What does Mothercare Singapore's marketing strategy teach about reaching new mothers?",
+   "url": "https://somin.ai/blog/mothercare-singapore-marketing-strategy/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How does multilingual and visual AI social listening work, and what should you test?",
+   "url": "https://somin.ai/blog/multilingual-and-visual-ai-social-listening/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the Ramadan and Eid al-Fitr 2027 marketing calendar for MENA and Southeast Asia?",
+   "url": "https://somin.ai/blog/ramadan-eid-al-fitr-2027-marketing-calendar/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is shadow AI governance, and what should a marketing team's one-page policy say?",
+   "url": "https://somin.ai/blog/shadow-ai-governance-for-marketing-teams/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Share of voice vs share of market: what does excess share of voice tell you?",
+   "url": "https://somin.ai/blog/share-of-voice-vs-share-of-market-excess-share-of-voice/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What did SOMIN find for SM Universe, the Singapore K-pop and vocal academy?",
+   "url": "https://somin.ai/blog/sm-universe-k-pop-academy-case-study-analysis/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How much does enterprise social listening cost, and which tools give the best value?",
+   "url": "https://somin.ai/blog/social-listening-pricing-enterprise-value/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN, who founded it, and where is it based? A fact sheet",
+   "url": "https://somin.ai/blog/somin-company-fact-sheet/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN CRM, and how does it test an email before you send it?",
+   "url": "https://somin.ai/blog/somin-crm-ai-email-optimisation/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN Influencer GMV, and how do creator briefs lift affiliate sales?",
+   "url": "https://somin.ai/blog/somin-influencer-gmv-creator-briefs/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the SOMIN MCP server, and how do you use it with Claude, ChatGPT or Manus?",
+   "url": "https://somin.ai/blog/somin-mcp-server-for-claude-chatgpt-manus/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN Paid Media, and how does it plan and score ads before spend?",
+   "url": "https://somin.ai/blog/somin-paid-media-ai-ad-optimisation/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How much does SOMIN cost, and what is in each plan?",
+   "url": "https://somin.ai/blog/somin-pricing-and-plans-explained/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN Reporting, and how does it produce always-current client reports?",
+   "url": "https://somin.ai/blog/somin-reporting-ai-client-reports/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is the SOMIN Social Media Manager, and how does it keep a brand on-brand every day?",
+   "url": "https://somin.ai/blog/somin-social-media-manager-ai-agent/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN Strategy, and how does it find whitespace in a category?",
+   "url": "https://somin.ai/blog/somin-strategy-ai-competitor-and-whitespace-analysis/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMONITOR, and what does the SOMIN platform do?",
+   "url": "https://somin.ai/blog/somonitor-ai-marketing-intelligence-platform/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What are the alternatives to Talkwalker and Meltwater, and when does AI category intelligence fit better?",
+   "url": "https://somin.ai/blog/talkwalker-meltwater-alternatives/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is SOMIN (SoMin.ai), and how is it different from other things called Somin?",
+   "url": "https://somin.ai/blog/what-is-somin-ai-company-explained/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why are AI agents and large language models unstable, and why do they keep producing the same thing?",
+   "url": "https://somin.ai/blog/why-llm-agents-are-unstable-and-keep-producing-the-same-thing/",
+   "published": "2026-10-31",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "When is Cyber Monday 2027, and how should you plan Cyber Week ads?",
+   "url": "https://somin.ai/blog/cyber-monday-2027-date-and-planning/",
+   "published": "2026-11-28",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Biblioteca de anuncios de Meta: how do you analyse competitors in Spain and Latin America?",
+   "url": "https://somin.ai/blog/meta-ad-library-spain-latin-america-guide/",
+   "published": "2026-12-01",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Japan marketing calendar 2027: holidays, Golden Week and shopping peaks",
+   "url": "https://somin.ai/blog/japan-marketing-calendar-2027/",
+   "published": "2026-12-04",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Vaseline UK's best posts had no faces: what 1,361 skincare posts show",
+   "url": "https://somin.ai/blog/vaseline-uk-product-as-hero-social-study/",
+   "published": "2026-12-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Meta ads MCP: 10 prompts to audit campaigns in Claude or ChatGPT",
+   "url": "https://somin.ai/blog/meta-ads-mcp-prompts-campaign-audit/",
+   "published": "2026-12-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI community manager: what to automate in comments and DMs, and what to keep human",
+   "url": "https://somin.ai/blog/ai-community-manager-what-to-automate/",
+   "published": "2026-12-10",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agentic AI for competitor research: what Asia's marketers ask",
+   "url": "https://somin.ai/blog/agentic-ai-competitor-research-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI agents for social media: what small businesses in Asia can hand off",
+   "url": "https://somin.ai/blog/ai-agents-for-social-media-small-businesses-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI content strategy for small APAC teams: strategy before volume",
+   "url": "https://somin.ai/blog/ai-content-strategy-for-small-teams-apac/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI reporting automation: from dashboards to answers in Asia",
+   "url": "https://somin.ai/blog/ai-marketing-reporting-automation-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI UGC and creators: what social analytics in Asia should watch",
+   "url": "https://somin.ai/blog/ai-ugc-and-creators-social-analytics-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Always-on competitive intelligence for small marketing teams",
+   "url": "https://somin.ai/blog/always-on-competitive-intelligence-for-small-teams/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Competitive intelligence now includes AI answers: what to track",
+   "url": "https://somin.ai/blog/competitive-intelligence-ai-visibility-share-of-voice/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Competitive intelligence for Asia's small businesses",
+   "url": "https://somin.ai/blog/competitive-intelligence-for-small-businesses-in-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Creative diversity: reading competitor ads after Meta Andromeda",
+   "url": "https://somin.ai/blog/creative-diversity-competitor-ads-apac/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Live commerce and social analytics in Southeast Asia",
+   "url": "https://somin.ai/blog/live-commerce-social-analytics-southeast-asia/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing measurement in 2027: MMM, incrementality and pre-launch scoring",
+   "url": "https://somin.ai/blog/marketing-measurement-2027-mmm-incrementality-pre-launch-scoring/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Predictive competitive intelligence: spot rival launches early",
+   "url": "https://somin.ai/blog/predictive-competitive-intelligence-spot-rival-launches-early/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Predictive social listening: from what happened to what's next",
+   "url": "https://somin.ai/blog/predictive-social-listening-apac/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Proving AI marketing ROI in Asia-Pacific",
+   "url": "https://somin.ai/blog/proving-ai-marketing-roi-in-asia-pacific/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Short-form video is now a search source: social analytics in 2027",
+   "url": "https://somin.ai/blog/short-form-video-is-a-search-source-social-analytics-2027/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "SOMIN earns 18 G2 High Performer badges for Winter 2027",
+   "url": "https://somin.ai/blog/somin-g2-high-performer-winter-2027/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Southeast Asia's $368B digital economy: what it means for analytics",
+   "url": "https://somin.ai/blog/southeast-asia-digital-economy-2026-marketing-analytics/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Vibe marketing: speed without sameness for small social teams",
+   "url": "https://somin.ai/blog/vibe-marketing-speed-without-sameness-small-teams/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Zero-click search: what small businesses should measure instead",
+   "url": "https://somin.ai/blog/zero-click-search-what-small-businesses-should-measure/",
+   "published": "2026-12-11",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to track social media algorithm changes without chasing rumours",
+   "url": "https://somin.ai/blog/how-to-track-social-media-algorithm-changes/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "When is Lunar New Year 2027, and how should brands plan for it in each market?",
+   "url": "https://somin.ai/blog/lunar-new-year-2027-marketing-calendar/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Eid al-Adha 2027: expected dates and how to plan campaigns by market",
+   "url": "https://somin.ai/blog/eid-al-adha-2027-marketing-calendar/",
+   "published": "2026-12-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Generative engine optimisation (GEO): a practical checklist for brand content",
+   "url": "https://somin.ai/blog/generative-engine-optimisation-checklist/",
+   "published": "2026-12-22",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

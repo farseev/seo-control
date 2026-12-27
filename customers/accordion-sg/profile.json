@@ -1,0 +1,120 @@
+{
+  "slug": "accordion-sg",
+  "brand": "accordion.sg",
+  "brand_terms": [
+    "accordion.sg"
+  ],
+  "one_line": "Singapore's accordion community and music school, A&G Academy.",
+  "site_url": "https://accordion.sg",
+  "languages": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "pt",
+    "ru",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "ms",
+    "ta",
+    "th",
+    "vi",
+    "id",
+    "fil",
+    "hi",
+    "ar"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "accordion lessons and instruments",
+    "audience": "accordion learners, buyers and event hosts in Singapore"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "Lessons",
+      "url": "https://accordion.sg/lessons.html"
+    },
+    {
+      "name": "Piano accordions",
+      "url": "https://accordion.sg/shop-piano.html"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "Prof. Aleks Farseev",
+    "role": "",
+    "url": "https://farseev.com/"
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/accordion",
+    "branch": "main",
+    "platform": "other-markdown",
+    "url_pattern": "/{slug}.html",
+    "file_pattern": "{slug}.html",
+    "blog_path": "/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://accordion.sg/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Read READ-ME.txt and README.txt first. Use the repository's own tools, never hand-made pages: add the English article in the format of the newest existing one, then run tools/i18n.py extract, todo <code>, merge and build for every language in i18n/, and tools/check_site.py must pass. Never change prices, products or payment links."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "no workspace confirmed for this site yet"
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "https://accordion.sg/",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "SG",
+    "trends_industry_terms": [
+      "accordion",
+      "accordion lessons",
+      "music lessons"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice"
+    ]
+  }
+}

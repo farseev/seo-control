@@ -1,0 +1,114 @@
+{
+  "slug": "touchigh-ai",
+  "brand": "ToucHigh",
+  "brand_terms": [
+    "touchigh"
+  ],
+  "one_line": "ToucHigh runs overseas social media and lead generation for Chinese factories and cross-border sellers.",
+  "site_url": "https://touchigh.ai",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "hi",
+    "id",
+    "ms",
+    "vi",
+    "th",
+    "fil",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "ru",
+    "ar"
+  ],
+  "market": {
+    "country": "CN",
+    "industry": "overseas social media and AI search visibility",
+    "audience": "Chinese factories and cross-border e-commerce sellers"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "ToucHigh",
+      "url": "https://touchigh.ai/"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "",
+    "role": "",
+    "url": ""
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/touchigh",
+    "branch": "main",
+    "platform": "other-markdown",
+    "url_pattern": "/blog/{slug}/",
+    "file_pattern": "blog/{slug}/index.html",
+    "blog_path": "/blog/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://touchigh.ai/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Read AEO-GEO-README.md and CHANGES-BLOG.md first. Chinese is the default at /blog/<slug>/ and English is /blog/en/<slug>/. Use tools/articles.py, tools/article_i18n.py, tools/build_i18n.py and tools/hubs.py for all languages; tools/check_site.py must pass. Pushing to main also rebuilds the China edition by itself."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "no workspace confirmed for this site yet"
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:touchigh.ai",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "",
+    "trends_industry_terms": [
+      "generative engine optimization",
+      "TikTok for factories",
+      "B2B social media marketing"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice"
+    ]
+  }
+}

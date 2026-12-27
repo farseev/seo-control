@@ -1,0 +1,122 @@
+{
+  "slug": "orthodox-sg",
+  "brand": "orthodox.sg",
+  "brand_terms": [
+    "orthodox.sg"
+  ],
+  "one_line": "A home for Orthodox Christians across Asia: liturgy texts, calendar, audio Bible and readings.",
+  "site_url": "https://orthodox.sg",
+  "languages": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "hi",
+    "id",
+    "ms",
+    "ta",
+    "vi",
+    "th",
+    "fil",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "el",
+    "ro",
+    "ru",
+    "ar"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "Orthodox Christianity",
+    "audience": "Orthodox Christians and enquirers in Asia"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "Calendar",
+      "url": "https://orthodox.sg/calendar.html"
+    },
+    {
+      "name": "Liturgy",
+      "url": "https://orthodox.sg/liturgy.html"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "",
+    "role": "",
+    "url": ""
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/orthodox",
+    "branch": "main",
+    "platform": "other-markdown",
+    "url_pattern": "/blog/{slug}.html",
+    "file_pattern": "blog/{slug}.html",
+    "blog_path": "/blog/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://orthodox.sg/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Read README.md first. zh-hant and hi come from tools/i18n.py; the other languages are hand-made pages in blog/<lang>/ and need the same structure as the newest article. tools/check_site.py must pass. Only the 20 Readings languages; leave parish pages, photos and permissions alone. Dates and feasts must match the site's own calendar. Quote Scripture and Fathers only from a checked, public-domain source."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "no workspace confirmed for this site yet"
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:orthodox.sg",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "SG",
+    "trends_industry_terms": [
+      "Orthodox Church",
+      "Orthodox calendar",
+      "Orthodox fasting"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice",
+      "church politics and disputes between jurisdictions"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "somin-ai",
+  "brand": "SOMIN",
+  "brand_terms": [
+    "somin"
+  ],
+  "one_line": "SOMIN turns live competitor and audience data into pre-scored campaign concepts.",
+  "site_url": "https://somin.ai",
+  "languages": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "fil",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "ar",
+    "ru"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "AI marketing intelligence",
+    "audience": "brand and agency marketing teams"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "SOMIN platform",
+      "url": "https://somin.ai/"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "SOMIN Team",
+    "role": "",
+    "url": "https://somin.ai/"
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/somin-website",
+    "branch": "main",
+    "platform": "other-markdown",
+    "url_pattern": "/blog/{slug}/",
+    "file_pattern": "content/blog/{slug}.html",
+    "blog_path": "/blog/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://somin.ai/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Read AGENTS.md first and follow it. Articles are content/blog/<slug>.html with a meta header. Translate with scripts/i18n_todo.py --write and scripts/i18n_merge.py into every language in i18n.py LANGS. python3 build.py, tests/check_static.py and tests/test_tracking.py must all pass. Set 'published' in the meta header."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "no workspace confirmed for this site yet"
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:somin.ai",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "",
+    "trends_industry_terms": [
+      "AI marketing",
+      "competitor analysis",
+      "generative engine optimisation"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice"
+    ]
+  }
+}

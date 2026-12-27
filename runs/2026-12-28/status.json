@@ -1,6 +1,6 @@
 {
  "week_of": "2026-12-28",
- "started": null,
+ "started": "2026-12-27T22:42:58+08:00",
  "offline_alert_sent": false,
  "sites": {
   "somin-ai": {
@@ -40,8 +40,8 @@
    "problem": "Not scheduled: the weekly runs start on 3 January 2027"
   },
   "farseev-com": {
-   "state": "waiting",
-   "updated": "2026-12-27T22:40:54+08:00",
+   "state": "working",
+   "updated": "2026-12-27T22:42:58+08:00",
    "urls": [],
    "problem": ""
   }

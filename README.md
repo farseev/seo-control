@@ -30,5 +30,5 @@ A whole week marked `blocked` with the problem "Not scheduled" is skipped on pur
 
 ## Insight angles
 
-The owner wants insight angles (`narratives` in `profile.json`) on by default for every site. Where a site has `mode: locked`, use the named workspace on the named connector when choosing topics.
-A site stays `off` only while no workspace covers its subject. Never use a client's workspace, and never publish anything marked QA-TEST.
+The owner wants insight angles (`narratives` in `profile.json`) on by default, except for accordion-sg, faithdriven-sg and orthodox-sg, which he keeps off. Where a site has `mode: locked`, use the named workspace on the named connector when choosing topics.
+Do not turn those three on unless he asks. A new site stays `off` only while no workspace covers its subject. Never use a client's workspace, and never publish anything marked QA-TEST.

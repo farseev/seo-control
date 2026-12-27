@@ -20,3 +20,4 @@ One file per week, named after the Monday the articles are dated from.
 ```
 
 `state` is `waiting`, `working`, `published` or `blocked`. A site marked `working` and updated less than 2.5 hours ago belongs to a run that is still going.
+A whole week marked `blocked` with the problem "Not scheduled" is skipped on purpose, and nobody needs an alert about it.

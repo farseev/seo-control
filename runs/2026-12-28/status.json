@@ -1,0 +1,49 @@
+{
+ "week_of": "2026-12-28",
+ "started": null,
+ "offline_alert_sent": false,
+ "sites": {
+  "somin-ai": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "touchigh-ai": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "defygroup-ai": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "accordion-sg": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "faithdriven-sg": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "orthodox-sg": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  },
+  "farseev-com": {
+   "state": "blocked",
+   "updated": "2026-12-27T22:40:00+08:00",
+   "urls": [],
+   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+  }
+ }
+}

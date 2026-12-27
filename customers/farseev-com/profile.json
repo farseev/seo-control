@@ -60,14 +60,14 @@
     "notes": "Write content/blog/<slug>.txt in the format described at the top of tools/build_blog.py, run python3 tools/build_blog.py, then tools/i18n.py extract, todo, merge and build for every language in i18n/. tools/check_site.py must pass. The articles speak as Aleks: no invented quotes, anecdotes or personal claims."
   },
   "narratives": {
-    "mode": "off",
-    "connector": null,
-    "workspace_id": null,
-    "workspace_name": null,
-    "scope": null,
+    "mode": "locked",
+    "connector": "DEFY",
+    "workspace_id": 1545,
+    "workspace_name": "SOMIN | Social Listening",
+    "scope": "industry",
     "allow_create": false,
     "max_age_days": 90,
-    "reason": "no workspace confirmed for this site yet"
+    "reason": "On by default, decided by the owner on 27 December 2026. Industry scope: use moments and insights, skip propositions. Ignore anything marked QA-TEST."
   },
   "google": {
     "access": "chrome",

@@ -27,3 +27,8 @@ One file per week, named after the Monday the articles are dated from.
 
 `state` is `waiting`, `working`, `published` or `blocked`. A site marked `working` and updated less than 2.5 hours ago belongs to a run that is still going.
 A whole week marked `blocked` with the problem "Not scheduled" is skipped on purpose, and nobody needs an alert about it.
+
+## Insight angles
+
+The owner wants insight angles (`narratives` in `profile.json`) on by default for every site. Where a site has `mode: locked`, use the named workspace on the named connector when choosing topics.
+A site stays `off` only while no workspace covers its subject. Never use a client's workspace, and never publish anything marked QA-TEST.

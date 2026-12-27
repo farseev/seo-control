@@ -60,14 +60,14 @@
     "notes": "Read AGENTS.md first and follow it. Articles are content/blog/<slug>.html with a meta header. Translate with scripts/i18n_todo.py --write and scripts/i18n_merge.py into every language in i18n.py LANGS. python3 build.py, tests/check_static.py and tests/test_tracking.py must all pass. Set 'published' in the meta header."
   },
   "narratives": {
-    "mode": "off",
-    "connector": null,
-    "workspace_id": null,
-    "workspace_name": null,
-    "scope": null,
+    "mode": "locked",
+    "connector": "DEFY",
+    "workspace_id": 1545,
+    "workspace_name": "SOMIN | Social Listening",
+    "scope": "industry",
     "allow_create": false,
     "max_age_days": 90,
-    "reason": "no workspace confirmed for this site yet"
+    "reason": "On by default, decided by the owner on 27 December 2026. Industry scope: use moments and insights, skip propositions. Ignore anything marked QA-TEST."
   },
   "google": {
     "access": "chrome",

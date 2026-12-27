@@ -73,7 +73,7 @@
     "scope": null,
     "allow_create": false,
     "max_age_days": 90,
-    "reason": "no workspace confirmed for this site yet"
+    "reason": "The owner wants this on by default (27 December 2026), but no workspace covers this site's subject yet. Set to locked as soon as one exists."
   },
   "google": {
     "access": "chrome",

@@ -59,14 +59,14 @@
     "notes": "Read CHANGES-SITE.md first. There is no build tool in the repo: copy the newest article's structure exactly for the English page and all 15 other languages (/blog/<lang>/<slug>/), its hero and share images, then update the 16 blog hubs, the feeds, sitemap.xml, llms.txt and llms-full.txt. The site redirects defygroup.ai to www.defygroup.ai; keep the canonical addresses as the existing pages have them."
   },
   "narratives": {
-    "mode": "off",
-    "connector": null,
-    "workspace_id": null,
-    "workspace_name": null,
-    "scope": null,
+    "mode": "locked",
+    "connector": "DEFY",
+    "workspace_id": 1545,
+    "workspace_name": "SOMIN | Social Listening",
+    "scope": "industry",
     "allow_create": false,
     "max_age_days": 90,
-    "reason": "no workspace confirmed for this site yet"
+    "reason": "On by default, decided by the owner on 27 December 2026. Industry scope: use moments and insights, skip propositions. Ignore anything marked QA-TEST."
   },
   "google": {
     "access": "chrome",

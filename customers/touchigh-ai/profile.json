@@ -60,14 +60,14 @@
     "notes": "Before writing, read the project docs claude/touchigh-site-refresh-dec-2026.md, claude/touchigh-factory-owner-series.md and claude/touchigh-china-edition.md: they hold the owner's rules on names, prices, booking and case studies. If they cannot be read, mark this site blocked and say so. Read AEO-GEO-README.md and CHANGES-BLOG.md too. 17 languages. Check the newest articles for the address pattern: English /blog/<slug>/, Simplified Chinese /blog/zh/<slug>/, others /blog/<lang>/<slug>/, x-default on the Chinese page. Older articles use other patterns, so follow the newest. Use the tools/ folder for articles, languages and hubs. New files under assets/ need git add -f. Before every push tools/check_site.py and tools/browser_check.cjs must pass. Pushing to main also rebuilds the China edition by itself."
   },
   "narratives": {
-    "mode": "off",
-    "connector": null,
-    "workspace_id": null,
-    "workspace_name": null,
-    "scope": null,
+    "mode": "locked",
+    "connector": "DEFY",
+    "workspace_id": 1545,
+    "workspace_name": "SOMIN | Social Listening",
+    "scope": "industry",
     "allow_create": false,
     "max_age_days": 90,
-    "reason": "no workspace confirmed for this site yet"
+    "reason": "On by default, decided by the owner on 27 December 2026. Industry scope: use moments and insights, skip propositions. Ignore anything marked QA-TEST."
   },
   "google": {
     "access": "chrome",

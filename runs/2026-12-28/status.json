@@ -23,9 +23,9 @@
   },
   "defygroup-ai": {
    "state": "working",
-   "updated": "2026-12-28T22:10:40+08:00",
+   "updated": "2026-12-28T22:12:01+08:00",
    "urls": [],
-   "problem": "Chrome connected twice (19:43 and 20:05) but dropped within two minutes each time, before the workflow could be started; GitHub shows no new run. All 5 articles are staged on farseev/defy branch defy-website-sync and the sync was rehearsed cleanly against live main a892c79. Browser 1 is signed in to GitHub and shows the Run workflow button. Next step: run the workflow once as soon as Chrome is connected, then live checks, sitemap and history."
+   "problem": "Workflow run 5 succeeded 22:11 (live main 2b32297). Left: live checks, sitemap, indexing, history."
   },
   "accordion-sg": {
    "state": "waiting",

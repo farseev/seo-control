@@ -34,10 +34,16 @@
    "problem": ""
   },
   "accordion-sg": {
-   "state": "working",
-   "updated": "2026-12-28T22:48:52+08:00",
-   "urls": [],
-   "problem": "Pushed to the live branch; live checks, sitemap and history left."
+   "state": "published",
+   "updated": "2026-12-28T22:54:19+08:00",
+   "urls": [
+    "https://accordion.sg/how-to-play-double-bass-first-lesson.html",
+    "https://accordion.sg/accordion-for-kids-when-to-start.html",
+    "https://accordion.sg/button-accordion-notes-c-system-b-system.html",
+    "https://accordion.sg/from-piano-to-accordion.html",
+    "https://accordion.sg/instruments-similar-to-the-accordion.html"
+   ],
+   "problem": ""
   },
   "faithdriven-sg": {
    "state": "waiting",

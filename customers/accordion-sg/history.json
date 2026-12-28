@@ -461,6 +461,41 @@
    "published": "2026-12-13",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "How do you play the double bass? A first lesson",
+   "target_query": "how to play double bass",
+   "url": "https://accordion.sg/how-to-play-double-bass-first-lesson.html",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Accordion for kids: when can a child start?",
+   "target_query": "accordion for kids",
+   "url": "https://accordion.sg/accordion-for-kids-when-to-start.html",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Button accordion notes: how the C-system and B-system work",
+   "target_query": "button accordion notes",
+   "url": "https://accordion.sg/button-accordion-notes-c-system-b-system.html",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "From piano to accordion: what carries over and what is new",
+   "target_query": "learn accordion from piano",
+   "url": "https://accordion.sg/from-piano-to-accordion.html",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Which instruments are similar to the accordion?",
+   "target_query": "instruments similar to accordion",
+   "url": "https://accordion.sg/instruments-similar-to-the-accordion.html",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

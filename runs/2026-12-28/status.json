@@ -23,9 +23,9 @@
   },
   "defygroup-ai": {
    "state": "working",
-   "updated": "2026-12-28T09:18:45+08:00",
+   "updated": "2026-12-28T09:19:52+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Articles staged on defy-website-sync; waiting for the Mac mini browser to start the sync workflow"
   },
   "accordion-sg": {
    "state": "waiting",

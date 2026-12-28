@@ -69,6 +69,41 @@
    "published": "2026-09-24",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "Bible verses about work: twelve passages and what each one asks",
+   "target_query": "bible verses about work",
+   "url": "https://faithdriven.sg/articles/bible-verses-about-work/",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "The parable of the talents: what does it ask of a business owner?",
+   "target_query": "parable of the talents",
+   "url": "https://faithdriven.sg/articles/parable-of-the-talents-business-owner/",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "What is business as mission, and what does not count?",
+   "target_query": "business as mission",
+   "url": "https://faithdriven.sg/articles/business-as-mission-explained/",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "What is a Christian social enterprise in Singapore, and how do you begin?",
+   "target_query": "christian social enterprise",
+   "url": "https://faithdriven.sg/articles/christian-social-enterprise-singapore/",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "How do you open a business meeting with prayer?",
+   "target_query": "opening prayer for business meeting",
+   "url": "https://faithdriven.sg/articles/opening-prayer-for-business-meeting/",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

@@ -46,10 +46,16 @@
    "problem": ""
   },
   "faithdriven-sg": {
-   "state": "working",
-   "updated": "2026-12-28T23:10:50+08:00",
-   "urls": [],
-   "problem": "Pushed to the live branch; live checks, sitemap and history left."
+   "state": "published",
+   "updated": "2026-12-28T23:13:48+08:00",
+   "urls": [
+    "https://faithdriven.sg/articles/bible-verses-about-work/",
+    "https://faithdriven.sg/articles/parable-of-the-talents-business-owner/",
+    "https://faithdriven.sg/articles/business-as-mission-explained/",
+    "https://faithdriven.sg/articles/christian-social-enterprise-singapore/",
+    "https://faithdriven.sg/articles/opening-prayer-for-business-meeting/"
+   ],
+   "problem": ""
   },
   "orthodox-sg": {
    "state": "blocked",

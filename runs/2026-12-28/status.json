@@ -4,10 +4,10 @@
  "offline_alert_sent": true,
  "sites": {
   "somin-ai": {
-   "state": "blocked",
-   "updated": "2026-12-27T22:40:00+08:00",
+   "state": "working",
+   "updated": "2026-12-28T08:21:50+08:00",
    "urls": [],
-   "problem": "Not scheduled: the weekly runs start on 3 January 2027"
+   "problem": ""
   },
   "touchigh-ai": {
    "state": "waiting",

@@ -22,10 +22,10 @@
    "problem": ""
   },
   "defygroup-ai": {
-   "state": "working",
-   "updated": "2026-12-28T09:19:52+08:00",
+   "state": "waiting",
+   "updated": "2026-12-28T09:44:07+08:00",
    "urls": [],
-   "problem": "Articles staged on defy-website-sync; waiting for the Mac mini browser to start the sync workflow"
+   "problem": "Mac mini Chrome went offline. All 5 articles are staged on farseev/defy branch defy-website-sync and the sync was rehearsed cleanly against live main a892c79. Next step: run the 'Sync from staging branch' workflow once, then live checks, sitemap and history."
   },
   "accordion-sg": {
    "state": "waiting",

@@ -1,1 +1,49 @@
-{"urls": []}
+{
+ "urls": [
+  {
+   "url": "https://www.defygroup.ai/blog/retail-media-budget-share/",
+   "status": "requested",
+   "added": "2026-12-28",
+   "pr": null,
+   "requests": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "url": "https://www.defygroup.ai/blog/chatgpt-ads-small-business/",
+   "status": "requested",
+   "added": "2026-12-28",
+   "pr": null,
+   "requests": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "url": "https://www.defygroup.ai/blog/how-to-choose-ai-marketing-agency-questions/",
+   "status": "requested",
+   "added": "2026-12-28",
+   "pr": null,
+   "requests": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "url": "https://www.defygroup.ai/blog/brand-voice-guidelines-for-ai/",
+   "status": "requested",
+   "added": "2026-12-28",
+   "pr": null,
+   "requests": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "url": "https://www.defygroup.ai/blog/social-media-audit-one-afternoon/",
+   "status": "requested",
+   "added": "2026-12-28",
+   "pr": null,
+   "requests": [
+    "2026-12-28"
+   ]
+  }
+ ]
+}

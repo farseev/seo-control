@@ -22,10 +22,16 @@
    "problem": "The project docs that hold the owner's rules cannot be opened in this session"
   },
   "defygroup-ai": {
-   "state": "working",
-   "updated": "2026-12-28T22:12:01+08:00",
-   "urls": [],
-   "problem": "Workflow run 5 succeeded 22:11 (live main 2b32297). Left: live checks, sitemap, indexing, history."
+   "state": "published",
+   "updated": "2026-12-28T22:21:53+08:00",
+   "urls": [
+    "https://www.defygroup.ai/blog/retail-media-budget-share/",
+    "https://www.defygroup.ai/blog/chatgpt-ads-small-business/",
+    "https://www.defygroup.ai/blog/how-to-choose-ai-marketing-agency-questions/",
+    "https://www.defygroup.ai/blog/brand-voice-guidelines-for-ai/",
+    "https://www.defygroup.ai/blog/social-media-audit-one-afternoon/"
+   ],
+   "problem": ""
   },
   "accordion-sg": {
    "state": "waiting",

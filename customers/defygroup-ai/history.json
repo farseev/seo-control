@@ -629,6 +629,41 @@
    "published": "2026-12-11",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "Retail media budget: how much should you spend?",
+   "target_query": "retail media budget",
+   "url": "https://www.defygroup.ai/blog/retail-media-budget-share/",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "ChatGPT ads for small business: worth it yet?",
+   "target_query": "chatgpt ads for small business",
+   "url": "https://www.defygroup.ai/blog/chatgpt-ads-small-business/",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "How to choose an AI marketing agency: 10 questions",
+   "target_query": "how to choose an ai marketing agency",
+   "url": "https://www.defygroup.ai/blog/how-to-choose-ai-marketing-agency-questions/",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Brand voice guidelines for AI: a one-page method",
+   "target_query": "brand voice guidelines for ai",
+   "url": "https://www.defygroup.ai/blog/brand-voice-guidelines-for-ai/",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Social media audit in one afternoon: a template",
+   "target_query": "social media audit",
+   "url": "https://www.defygroup.ai/blog/social-media-audit-one-afternoon/",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

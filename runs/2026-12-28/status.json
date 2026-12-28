@@ -16,10 +16,10 @@
    "problem": ""
   },
   "touchigh-ai": {
-   "state": "waiting",
-   "updated": "2026-12-28T08:21:48+08:00",
+   "state": "blocked",
+   "updated": "2026-12-28T09:44:11+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "The project docs that hold the owner's rules cannot be opened in this session"
   },
   "defygroup-ai": {
    "state": "waiting",
@@ -40,10 +40,10 @@
    "problem": "Mac mini Chrome went offline before the search data could be read; nothing written yet"
   },
   "orthodox-sg": {
-   "state": "waiting",
-   "updated": "2026-12-28T08:21:48+08:00",
+   "state": "blocked",
+   "updated": "2026-12-28T09:44:11+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "The project docs that hold the owner's rules cannot be opened in this session"
   },
   "farseev-com": {
    "state": "published",
@@ -68,6 +68,7 @@
   "2026-12-27T23:11:13+08:00: second run. Dry-run pushes (nothing written) were accepted for six website repositories; defygroup-ai can be read but its push was refused. The Chrome browsers were listed twice; still none marked as the Mac mini. No Slack message, because this problem was already sent this week.",
   "Repository check: control repository attached yes, push yes; somin-ai attached yes, push yes; touchigh-ai attached yes, push yes; defygroup-ai attached yes, push no; accordion-sg attached yes, push yes; faithdriven-sg attached yes, push yes; orthodox-sg attached yes, push yes; farseev-com attached yes, push yes.",
   "2026-12-27T23:52:29+08:00: farseev-com published, 5 articles in 17 languages, all 85 pages checked live. Mac mini browser identified by the caller of the run; Search Console, Trends and Keyword Planner all worked. Sitemap submitted; indexing requested for 4 of 5 addresses, then Google's daily limit was reached.",
-  "2026-12-28T08:21:48+08:00: The owner asked by hand, in the session of the 6 am retry, to do the remaining six sites this week. on_hold_until stays in the profiles, so scheduled retries keep leaving them alone."
+  "2026-12-28T08:21:48+08:00: The owner asked by hand, in the session of the 6 am retry, to do the remaining six sites this week. on_hold_until stays in the profiles, so scheduled retries keep leaving them alone.",
+  "2026-12-28T09:44:11+08:00: somin-ai published by hand start: 5 articles in 17 languages, 85 pages checked live, sitemap submitted, Google's daily indexing limit already used so 5 addresses wait in the queue."
  ]
 }

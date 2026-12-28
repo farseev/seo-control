@@ -2,10 +2,12 @@
  "urls": [
   {
    "url": "https://faithdriven.sg/articles/bible-verses-about-work/",
-   "status": "live",
+   "status": "requested",
    "added": "2026-12-28",
    "pr": null,
-   "requests": []
+   "requests": [
+    "2026-12-28"
+   ]
   },
   {
    "url": "https://faithdriven.sg/articles/parable-of-the-talents-business-owner/",

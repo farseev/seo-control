@@ -4,9 +4,15 @@
  "offline_alert_sent": true,
  "sites": {
   "somin-ai": {
-   "state": "working",
-   "updated": "2026-12-28T08:56:25+08:00",
-   "urls": [],
+   "state": "published",
+   "updated": "2026-12-28T09:03:09+08:00",
+   "urls": [
+    "https://somin.ai/blog/mothers-day-2027-dates-by-country/",
+    "https://somin.ai/blog/cyberday-chile-2027-latin-america-online-sale-dates/",
+    "https://somin.ai/blog/social-listening-philippines-taglish-tool-guide/",
+    "https://somin.ai/blog/how-to-calculate-engagement-rate-why-benchmarks-disagree/",
+    "https://somin.ai/blog/stop-ai-agents-duplicate-unwanted-updates-marketing/"
+   ],
    "problem": ""
   },
   "touchigh-ai": {

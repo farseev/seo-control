@@ -1133,6 +1133,41 @@
    "published": "2026-12-22",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "When is Mother's Day 2027? Dates by country and how brands should plan",
+   "target_query": "mother's day 2027",
+   "url": "https://somin.ai/blog/mothers-day-2027-dates-by-country/",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "When is CyberDay Chile 2027? Latin America's online sale dates, official and expected",
+   "target_query": "cyberday chile 2027",
+   "url": "https://somin.ai/blog/cyberday-chile-2027-latin-america-online-sale-dates/",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Social listening in the Philippines: how to choose a tool that reads Taglish",
+   "target_query": "social listening philippines",
+   "url": "https://somin.ai/blog/social-listening-philippines-taglish-tool-guide/",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "How do you calculate engagement rate, and why do published benchmarks disagree?",
+   "target_query": "engagement rate benchmarks",
+   "url": "https://somin.ai/blog/how-to-calculate-engagement-rate-why-benchmarks-disagree/",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "How do you stop AI agents from making duplicate or unwanted updates?",
+   "target_query": "stop ai agents duplicate updates",
+   "url": "https://somin.ai/blog/stop-ai-agents-duplicate-unwanted-updates-marketing/",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

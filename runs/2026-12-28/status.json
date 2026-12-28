@@ -29,15 +29,15 @@
   },
   "accordion-sg": {
    "state": "waiting",
-   "updated": "2026-12-28T08:21:48+08:00",
+   "updated": "2026-12-28T09:44:09+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Mac mini Chrome went offline before the search data could be read; nothing written yet"
   },
   "faithdriven-sg": {
    "state": "waiting",
-   "updated": "2026-12-28T08:21:48+08:00",
+   "updated": "2026-12-28T09:44:09+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Mac mini Chrome went offline before the search data could be read; nothing written yet"
   },
   "orthodox-sg": {
    "state": "waiting",

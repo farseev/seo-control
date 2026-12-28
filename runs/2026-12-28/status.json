@@ -22,10 +22,10 @@
    "problem": "The project docs that hold the owner's rules cannot be opened in this session"
   },
   "defygroup-ai": {
-   "state": "working",
-   "updated": "2026-12-28T19:43:57+08:00",
+   "state": "waiting",
+   "updated": "2026-12-28T20:09:09+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Chrome connected twice (19:43 and 20:05) but dropped within two minutes each time, before the workflow could be started; GitHub shows no new run. All 5 articles are staged on farseev/defy branch defy-website-sync and the sync was rehearsed cleanly against live main a892c79. Browser 1 is signed in to GitHub and shows the Run workflow button. Next step: run the workflow once as soon as Chrome is connected, then live checks, sitemap and history."
   },
   "accordion-sg": {
    "state": "waiting",

@@ -34,10 +34,10 @@
    "problem": ""
   },
   "accordion-sg": {
-   "state": "waiting",
-   "updated": "2026-12-28T14:57:03+08:00",
+   "state": "working",
+   "updated": "2026-12-28T22:21:55+08:00",
    "urls": [],
-   "problem": "No Chrome browser is connected to the account (checked three times, 14:57). The search data could not be read; nothing written yet."
+   "problem": ""
   },
   "faithdriven-sg": {
    "state": "waiting",

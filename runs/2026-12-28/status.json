@@ -23,21 +23,21 @@
   },
   "defygroup-ai": {
    "state": "waiting",
-   "updated": "2026-12-28T09:44:07+08:00",
+   "updated": "2026-12-28T14:57:03+08:00",
    "urls": [],
-   "problem": "Mac mini Chrome went offline. All 5 articles are staged on farseev/defy branch defy-website-sync and the sync was rehearsed cleanly against live main a892c79. Next step: run the 'Sync from staging branch' workflow once, then live checks, sitemap and history."
+   "problem": "No Chrome browser is connected to the account (checked three times, 14:57). All 5 articles are staged on farseev/defy branch defy-website-sync and the sync was rehearsed cleanly against live main a892c79, which is still the live version. Next step: run the 'Sync from staging branch' workflow once, then live checks, sitemap and history."
   },
   "accordion-sg": {
    "state": "waiting",
-   "updated": "2026-12-28T09:44:09+08:00",
+   "updated": "2026-12-28T14:57:03+08:00",
    "urls": [],
-   "problem": "Mac mini Chrome went offline before the search data could be read; nothing written yet"
+   "problem": "No Chrome browser is connected to the account (checked three times, 14:57). The search data could not be read; nothing written yet."
   },
   "faithdriven-sg": {
    "state": "waiting",
-   "updated": "2026-12-28T09:44:09+08:00",
+   "updated": "2026-12-28T14:57:03+08:00",
    "urls": [],
-   "problem": "Mac mini Chrome went offline before the search data could be read; nothing written yet"
+   "problem": "No Chrome browser is connected to the account (checked three times, 14:57). The search data could not be read; nothing written yet."
   },
   "orthodox-sg": {
    "state": "blocked",
@@ -70,6 +70,7 @@
   "2026-12-27T23:52:29+08:00: farseev-com published, 5 articles in 17 languages, all 85 pages checked live. Mac mini browser identified by the caller of the run; Search Console, Trends and Keyword Planner all worked. Sitemap submitted; indexing requested for 4 of 5 addresses, then Google's daily limit was reached.",
   "2026-12-28T08:21:48+08:00: The owner asked by hand, in the session of the 6 am retry, to do the remaining six sites this week. on_hold_until stays in the profiles, so scheduled retries keep leaving them alone.",
   "2026-12-28T09:44:11+08:00: somin-ai published by hand start: 5 articles in 17 languages, 85 pages checked live, sitemap submitted, Google's daily indexing limit already used so 5 addresses wait in the queue.",
-  "2026-12-28T10:17:00+08:00: The owner removed the hold on all sites. on_hold_until is gone from every profile, so scheduled retries may work on every site that is waiting. This replaces the 08:21 note."
+  "2026-12-28T10:17:00+08:00: The owner removed the hold on all sites. on_hold_until is gone from every profile, so scheduled retries may work on every site that is waiting. This replaces the 08:21 note.",
+  "2026-12-28T14:57:03+08:00: retry run stopped because no Chrome browser was connected. Slack not repeated: the 09:44 message already reported Chrome offline. Any computer in the account with Chrome open will do."
  ]
 }

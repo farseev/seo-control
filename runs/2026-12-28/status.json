@@ -47,9 +47,9 @@
   },
   "faithdriven-sg": {
    "state": "working",
-   "updated": "2026-12-28T22:54:21+08:00",
+   "updated": "2026-12-28T23:10:50+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Pushed to the live branch; live checks, sitemap and history left."
   },
   "orthodox-sg": {
    "state": "blocked",

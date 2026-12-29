@@ -57,7 +57,7 @@
     "sitemap_path": "sitemap.xml",
     "sitemap_url": "https://touchigh.ai/sitemap.xml",
     "llms_path": "llms.txt",
-    "notes": "Before writing, read the project docs claude/touchigh-site-refresh-dec-2026.md, claude/touchigh-factory-owner-series.md and claude/touchigh-china-edition.md: they hold the owner's rules on names, prices, booking and case studies. If they cannot be read, mark this site blocked and say so. Read AEO-GEO-README.md and CHANGES-BLOG.md too. 17 languages. Check the newest articles for the address pattern: English /blog/<slug>/, Simplified Chinese /blog/zh/<slug>/, others /blog/<lang>/<slug>/, x-default on the Chinese page. Older articles use other patterns, so follow the newest. Use the tools/ folder for articles, languages and hubs. New files under assets/ need git add -f. Before every push tools/check_site.py and tools/browser_check.cjs must pass. Pushing to main also rebuilds the China edition by itself."
+    "notes": "Read AEO-GEO-README.md, CHANGES-BLOG.md and tools/README.md first. Use the repository's own tools in tools/ for articles, languages, hubs, social cards and sitemaps, never hand-made pages. 17 languages. Follow the address pattern of the newest articles: English /blog/<slug>/, Simplified Chinese /blog/zh/<slug>/, others /blog/<lang>/<slug>/, x-default on the Chinese page. Update all 17 blog hubs, the sitemaps, both feeds, llms.txt and llms-full.txt. ToucHigh is the only company named as being behind the product or the work. As examples from practice use only the nine case studies already published on the site (assets/game/en/), worded as ToucHigh's own analysis of the brand, never as work for a client. Prices exactly as the site shows them: RMB only on Simplified Chinese pages, US dollars on all other pages; never change one. PRO links go to https://pro.touchigh.ai/. Keep the booking block and every call to action of the newest articles. Never call the campaign builder a game. Do not repeat or re-date the factory-owner series t103 to t128, which is already live. PICTURES: follow images in this profile. Load ElevenLabs creative_generate_image with ToolSearch before deciding that no image tool is there; if it does not work, try the image-generate tool of SOMIN, DEFY or TOUCHIGH. Look at every picture at full size before using it. The file name is the article's number (t134 and so on), not its slug: put that number in hero in meta.json, write new alt text in all 17 languages, and build the social cards from it with tools/og.py; ar, hi and th use the English card. If no picture can be made, use the best-fitting existing hero of the site and publish all the same. New files under assets/ need git add -f. After building, run tools/track_links.py. Before every push tools/check_site.py and tools/browser_check.cjs must pass. Never edit the branch china: pushing to main rebuilds the China edition by itself, and touchigh.com shows it only after its host copies it."
   },
   "narratives": {
     "mode": "locked",
@@ -83,6 +83,48 @@
       "TikTok for factories",
       "B2B social media marketing"
     ]
+  },
+  "images": {
+    "mode": "optional",
+    "providers": [
+      "elevenlabs",
+      "defy",
+      "touchigh",
+      "somin"
+    ],
+    "model": "gpt-image-2",
+    "quality": "medium",
+    "workspace_id": 5274,
+    "style": "Website article hero illustration in a soft matte 3D clay style. Palette: warm off-white background (#FBF7F2) with a gentle shadow, light warm grey, charcoal, cream, and one strong accent of orange (#F07A35); a few tiny pale lavender four-pointed sparkles. Rounded toy-like shapes, clean studio light, plenty of empty space around one centred composition.",
+    "rules": [
+      "no people, no hands",
+      "no text, letters or numbers anywhere",
+      "no real brand logos or app icons",
+      "no border"
+    ],
+    "outputs": [
+      {
+        "path": "assets/blog/hero/{slug}.jpg",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "path": "assets/blog/hero/{slug}-1536.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "path": "assets/blog/hero/{slug}-768.webp",
+        "width": 768,
+        "height": 512
+      }
+    ],
+    "budget": {
+      "max_images_per_run": 6,
+      "max_credits_per_run": 2600,
+      "approved_by": "",
+      "approved_on": ""
+    }
   },
   "reviewer": {
     "name": "Prof. Aleks Farseev",

@@ -22,6 +22,19 @@ One file per week, named after the Monday the articles are dated from.
 `state` is `waiting`, `working`, `published` or `blocked`. A site marked `working` and updated less than 2.5 hours ago belongs to a run that is still going.
 A whole week marked `blocked` with the problem "Not scheduled" is skipped on purpose, and nobody needs an alert about it.
 
+## All sites run the same way
+
+The owner decided on 30 December 2026 that all seven sites run alike: same steps, same checks, same day, no special conditions for one site. Everything a run needs is in the site's `profile.json` and in the site's own repository. A run never needs a document from a Claude project, and never marks a site `blocked` because such a document cannot be read, or because a picture cannot be made. Notes in `runs/` from before that date that say otherwise are out of date.
+
+The only difference is in the links:
+
+| Site | Extra step before the translations are built |
+|---|---|
+| `accordion-sg` | `tools/crosslinks.py`: each article to the shop, the Score Library, videos and related articles |
+| `orthodox-sg` | `tools/crosslinks.py`: each Reading to the calendar, fasting, Liturgy, Audio Bible or parishes, and to related Readings |
+
+Pictures: a site whose articles each have their own picture gets a new one per article. Where a profile has `images`, it gives the style, sizes and spending limit; without a name in `approved_by`, make no paid pictures and use an existing one.
+
 ## Insight angles
 
 The owner wants insight angles (`narratives` in `profile.json`) on by default, except for accordion-sg, faithdriven-sg and orthodox-sg, which he keeps off. Where a site has `mode: locked`, use the named workspace on the named connector when choosing topics.

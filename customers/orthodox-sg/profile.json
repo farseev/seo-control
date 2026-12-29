@@ -64,7 +64,7 @@
     "sitemap_path": "sitemap.xml",
     "sitemap_url": "https://orthodox.sg/sitemap.xml",
     "llms_path": "llms.txt",
-    "notes": "Before writing, read the project doc claude/orthodox-site-notes.md: it holds the owner's rules, including the style and the strict rules for article illustrations. If it cannot be read, mark this site blocked and say so. Read README.md first. zh-hant and hi come from tools/i18n.py; the other languages are hand-made pages in blog/<lang>/ and need the same structure as the newest article. tools/check_site.py must pass. Only the 20 Readings languages; leave parish pages, photos and permissions alone. Dates and feasts must match the site's own calendar. Quote Scripture and Fathers only from a checked, public-domain source."
+    "notes": "Read README.md first; its Update sections are the up-to-date manual. The articles are the site's Readings and carry the name orthodox.sg, not the name of one parish. zh-hant and hi come from tools/i18n.py; the other languages are hand-made pages in blog/<lang>/ and need the same structure as the newest article. Only the 20 Readings languages. LINKING STEP, for every new Reading, after its pages and its cards in every Readings index exist and before tools/i18n.py extract and build: follow the README section on links between the Readings and the site's tools. Give each of the 5 Readings its entry in tools/crosslinks.json (three Readings to read next), put it into the entry of at least one related older Reading, and link in the text to the tools that really help (church calendar, fasting, Divine Liturgy, Audio Bible, parishes), the same links in every language. Run python3 tools/crosslinks.py --check until it says OK. This also changes older Readings in every language: those files and tools/crosslinks.json belong in the same single publishing commit. After publishing, check on one live Reading that the links to the tools open. PICTURES: follow images in this profile. Load ElevenLabs creative_generate_image with ToolSearch before deciding that no image tool is there; if it does not work, try the image-generate tool of SOMIN, DEFY or TOUCHIGH. Look at every picture at full size before using it. The subject is a symbolic still life or a place that no other Reading uses, never a holy person or an icon; an Orthodox cross must be eight-pointed with the correct slant, so prefer a subject without one. If no picture can be made, use the picture of the closest existing Reading and publish all the same. Use no photographs in articles. tools/check_site.py must pass. Never delete files. Leave parish pages, photos, permissions, donations, calendar data and the audio Bible alone. Dates and feasts must match the site's own calendar. Quote Scripture and Fathers only from a checked, public-domain source."
   },
   "narratives": {
     "mode": "off",
@@ -90,6 +90,44 @@
       "Orthodox calendar",
       "Orthodox fasting"
     ]
+  },
+  "images": {
+    "mode": "optional",
+    "providers": [
+      "elevenlabs",
+      "somin",
+      "defy",
+      "touchigh"
+    ],
+    "model": "gpt-image-2",
+    "quality": "medium",
+    "workspace_id": null,
+    "style": "Fine-line copperplate engraving illustration, hand-hatched in warm sepia-brown ink on soft warm cream paper, with a few restrained accents of burnished gold leaf only on light sources and highlights. Quiet, reverent, contemplative mood; generous empty cream space; one centred subject in the middle third of a wide horizontal composition, so the image can be cropped to 16:9 without losing anything.",
+    "rules": [
+      "no people, no hands, no faces",
+      "no painted holy figures or icon images of any kind",
+      "no text, letters, numbers, inscriptions or signatures",
+      "no border or frame around the illustration",
+      "no onion domes, birch trees or snow"
+    ],
+    "outputs": [
+      {
+        "path": "blog/img/{slug}.jpg",
+        "width": 1536,
+        "height": 864
+      },
+      {
+        "path": "blog/img/{slug}-card.jpg",
+        "width": 720,
+        "height": 405
+      }
+    ],
+    "budget": {
+      "max_images_per_run": 6,
+      "max_credits_per_run": 2600,
+      "approved_by": "",
+      "approved_on": ""
+    }
   },
   "reviewer": {
     "name": "Prof. Aleks Farseev",

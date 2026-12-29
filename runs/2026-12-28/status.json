@@ -64,10 +64,10 @@
    "problem": ""
   },
   "orthodox-sg": {
-   "state": "blocked",
-   "updated": "2026-12-28T09:44:11+08:00",
+   "state": "working",
+   "updated": "2026-12-30T00:27:34+08:00",
    "urls": [],
-   "problem": "The project docs that hold the owner's rules cannot be opened in this session"
+   "problem": ""
   },
   "farseev-com": {
    "state": "published",

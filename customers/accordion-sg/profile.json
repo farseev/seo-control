@@ -63,7 +63,7 @@
     "sitemap_path": "sitemap.xml",
     "sitemap_url": "https://accordion.sg/sitemap.xml",
     "llms_path": "llms.txt",
-    "notes": "Read READ-ME.txt and README.txt first. Use the repository's own tools, never hand-made pages: add the English article in the format of the newest existing one, then run tools/i18n.py extract, todo <code>, merge and build for every language in i18n/, and tools/check_site.py must pass. Never change prices, products or payment links."
+    "notes": "Read READ-ME.txt and README.txt first. Use the repository's own tools, never hand-made pages: add the English article in the format of the newest existing one, then run tools/i18n.py extract, todo <code>, merge and build for every language in i18n/, and tools/check_site.py must pass. LINKING STEP, for every new article, after its English page and its card in blog.html exist and before the i18n steps: follow the section Links between articles, shop, scores and videos in README.txt. Give each of the 5 articles its own entry in TITLE and ART in tools/crosslinks.py (three articles to read next, plus the accordions, scores and video that really fit; leave empty what does not fit), link to it from at least one related older article, and run python3 tools/crosslinks.py --check until it passes. This also changes older articles and sometimes the shop, library or home page in every language: those files and tools/crosslinks.py belong in the same single publishing commit. After publishing, check on one live article that the links to the shop and the Score Library open. Never change prices, products or payment links."
   },
   "narratives": {
     "mode": "off",

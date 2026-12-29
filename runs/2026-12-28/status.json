@@ -64,10 +64,10 @@
    "problem": ""
   },
   "orthodox-sg": {
-   "state": "working",
-   "updated": "2026-12-30T00:38:54+08:00",
+   "state": "blocked",
+   "updated": "2026-12-30T00:53:03+08:00",
    "urls": [],
-   "problem": ""
+   "problem": "Everything is ready on the branch seo/2026-12-28 except the five illustrations: the image tool was not available in this session"
   },
   "farseev-com": {
    "state": "published",
@@ -97,6 +97,7 @@
   "2026-12-28T10:17:00+08:00: The owner removed the hold on all sites. on_hold_until is gone from every profile, so scheduled retries may work on every site that is waiting. This replaces the 08:21 note.",
   "2026-12-28T14:57:03+08:00: retry run stopped because no Chrome browser was connected. Slack not repeated: the 09:44 message already reported Chrome offline. Any computer in the account with Chrome open will do.",
   "2026-12-28T23:20:00+08:00: retry run finished the week. defygroup-ai synced through the browser (workflow run 5, 80 pages checked), accordion-sg (95 pages) and faithdriven-sg (90 pages) published and checked live; all three sitemaps submitted. Indexing confirmed for 9 of 15 addresses, then Google's daily limit. For from-piano-to-accordion and instruments-similar-to-the-accordion Chrome dropped during the request, so check them before asking again. Only the browser signed in to Google as the property owner has Search Console access; the other connected one does not.",
-  "2026-12-30T00:30:00+08:00: The owner asked by hand on 29 December to do touchigh-ai and orthodox-sg for this week, dated 28 December to 1 January; he supplied their site rules with the start. touchigh-ai published: 5 articles in 17 languages, 85 pages checked live. No Google account in any connected browser has the touchigh.ai Search Console property, so the sitemap was not submitted and 5 addresses wait in the queue. Image generation was not available, so the 5 articles share existing hero images of the site, as earlier articles there do."
+  "2026-12-30T00:30:00+08:00: The owner asked by hand on 29 December to do touchigh-ai and orthodox-sg for this week, dated 28 December to 1 January; he supplied their site rules with the start. touchigh-ai published: 5 articles in 17 languages, 85 pages checked live. No Google account in any connected browser has the touchigh.ai Search Console property, so the sitemap was not submitted and 5 addresses wait in the queue. Image generation was not available, so the 5 articles share existing hero images of the site, as earlier articles there do.",
+  "2026-12-30T01:00:00+08:00: orthodox-sg not published. Five articles in 20 languages, index, sitemap and llms.txt are finished on the branch seo/2026-12-28 of farseev/orthodox. Only the five illustrations are missing, because the image tool was not available in this session. To finish: add blog/img/<slug>.jpg (1536x864) and blog/img/<slug>-card.jpg (720x405) for each article, run tools/check_site.py, publish, then submit the sitemap. Topics on the branch: Orthodox Christmas on 7 January, the sign of the cross, the prayer rope, the iconostasis, whom Orthodox Christians worship."
  ]
 }

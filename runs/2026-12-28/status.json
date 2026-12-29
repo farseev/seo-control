@@ -64,10 +64,10 @@
    "problem": ""
   },
   "orthodox-sg": {
-   "state": "blocked",
-   "updated": "2026-12-30T00:53:03+08:00",
+   "state": "working",
+   "updated": "2026-12-30T00:55:00+08:00",
    "urls": [],
-   "problem": "Everything is ready on the branch seo/2026-12-28 except the five illustrations: the image tool was not available in this session"
+   "problem": ""
   },
   "farseev-com": {
    "state": "published",

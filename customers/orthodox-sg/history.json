@@ -489,6 +489,41 @@
    "published": "2026-11-29",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "Why Is Orthodox Christmas on 7 January?",
+   "target_query": "orthodox christmas january 7",
+   "url": "https://orthodox.sg/blog/why-orthodox-christmas-is-7-january.html",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "The Sign of the Cross in the Orthodox Church: How and Why",
+   "target_query": "orthodox sign of the cross",
+   "url": "https://orthodox.sg/blog/sign-of-the-cross-orthodox.html",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "The Orthodox Prayer Rope: What a Chotki or Komboskini Is For",
+   "target_query": "orthodox prayer rope",
+   "url": "https://orthodox.sg/blog/orthodox-prayer-rope-chotki-komboskini.html",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "The Iconostasis: What the Icon Screen in an Orthodox Church Means",
+   "target_query": "iconostasis",
+   "url": "https://orthodox.sg/blog/iconostasis-orthodox-church-explained.html",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Who Do Orthodox Christians Worship?",
+   "target_query": "who do orthodox christians worship",
+   "url": "https://orthodox.sg/blog/who-do-orthodox-christians-worship.html",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

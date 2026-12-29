@@ -958,6 +958,41 @@
    "published": "2027-06-28",
    "target_query": null,
    "run": "before autopilot"
+  },
+  {
+   "title": "Meta Ad Library: Study Your US Competitors' Ads in 45 Minutes",
+   "target_query": "meta ad library",
+   "url": "https://touchigh.ai/blog/meta-ad-library-competitor-research/",
+   "published": "2026-12-28",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "WhatsApp Business for Exporters: Catalog, Replies and What Messages Cost Now",
+   "target_query": "whatsapp business catalog",
+   "url": "https://touchigh.ai/blog/whatsapp-business-exporters-catalog-costs/",
+   "published": "2026-12-29",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Amazon's 75-Character Title Limit: How to Rewrite Titles and Item Highlights",
+   "target_query": "amazon title character limit",
+   "url": "https://touchigh.ai/blog/amazon-75-character-title-item-highlights/",
+   "published": "2026-12-30",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Reddit Marketing for New Overseas Brands: A 60-Day Plan That Won't Get You Banned",
+   "target_query": "reddit marketing",
+   "url": "https://touchigh.ai/blog/reddit-marketing-overseas-brands/",
+   "published": "2026-12-31",
+   "run": "2026-12-28"
+  },
+  {
+   "title": "Google Ads for Manufacturers: A First Search Campaign That Filters Out Retail Clicks",
+   "target_query": "google ads for manufacturers",
+   "url": "https://touchigh.ai/blog/google-ads-b2b-manufacturers-first-campaign/",
+   "published": "2027-01-01",
+   "run": "2026-12-28"
   }
  ]
 }

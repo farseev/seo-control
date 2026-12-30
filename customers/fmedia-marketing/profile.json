@@ -1,0 +1,114 @@
+{
+  "slug": "fmedia-marketing",
+  "brand": "FMedia",
+  "brand_terms": [
+    "fmedia"
+  ],
+  "one_line": "FMedia is a paid media profitability studio for Meta and Google advertisers.",
+  "site_url": "https://fmedia.marketing",
+  "languages": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "fil",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "ar",
+    "ru"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "paid media profitability",
+    "audience": "Meta and Google advertisers and e-commerce teams"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "FMedia",
+      "url": "https://fmedia.marketing/"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "FMedia editorial team",
+    "role": "",
+    "url": "https://fmedia.marketing/"
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "farseev/fmedia.marketing",
+    "branch": "master",
+    "platform": "other-markdown",
+    "url_pattern": "/blog/{slug}/",
+    "file_pattern": "blog/{slug}/index.html",
+    "blog_path": "/blog/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://fmedia.marketing/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "SOMIN Group site; all eight share one build system. Read README.md first. English pages are the source; never edit pages under a language folder by hand. 1) Write the week's posts into one posts.json as described in tools/group_add_posts.py of farseev/seo-control, each with its own weekday in 'date'. 2) python3 <seo-control>/tools/group_images.py <site> posts.json makes the covers and share pictures from the site's own artwork, free; look at each one. 3) python3 <seo-control>/tools/group_add_posts.py <site> posts.json adds the pages, cards, feed, sitemap and llms entries. 4) In the site: python3 tools/fix_404.py, python3 tools/i18n.py extract, then todo <code> / merge <code> for all 16 languages, python3 tools/i18n.py build, python3 tools/check_site.py, which must end with 0 errors. The build refuses to run while a translation is missing; never use --prune. 5) Push to master: GitHub Pages serves it. SUBJECT OF THIS SITE: Paid media and its profit: ROAS, budgets, creative fatigue, ad platforms, measurement. Marketing arithmetic only, never investment or tax advice. Stay inside it, because the sister sites cover the neighbouring subjects."
+  },
+  "narratives": {
+    "mode": "locked",
+    "connector": "DEFY",
+    "workspace_id": 1545,
+    "workspace_name": "SOMIN | Social Listening",
+    "scope": "industry",
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "On by default for sites whose subject the workspace covers (owner's decision of 27 December 2026). Industry scope: use moments and insights, skip propositions. Ignore anything marked QA-TEST."
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:fmedia.marketing",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "",
+    "trends_industry_terms": [
+      "ROAS",
+      "Meta ads",
+      "Google Ads"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice"
+    ]
+  }
+}

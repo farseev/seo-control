@@ -1,0 +1,144 @@
+{
+ "articles": [
+  {
+   "title": "Audience-grounded AI content: feeding models what people say",
+   "url": "https://gpt3.marketing/blog/audience-grounded-ai-content/",
+   "published": "2026-07-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to run a brand voice audit in the age of AI content",
+   "url": "https://gpt3.marketing/blog/how-to-run-a-brand-voice-audit/",
+   "published": "2026-07-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Human-edited content at scale: roles, loops and limits",
+   "url": "https://gpt3.marketing/blog/human-edited-content-at-scale/",
+   "published": "2026-07-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Authenticity outlasts trends: narrative over FOMO in AI content",
+   "url": "https://gpt3.marketing/blog/authenticity-outlasts-trends/",
+   "published": "2026-08-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Prompt libraries: how to build, version and govern them",
+   "url": "https://gpt3.marketing/blog/prompt-library-governance/",
+   "published": "2026-08-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "From GPT-3 to ChatGPT: what really changed for marketers",
+   "url": "https://gpt3.marketing/blog/from-gpt3-to-chatgpt-what-changed/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why AI drafts still need heavy editing, and how to need less",
+   "url": "https://gpt3.marketing/blog/why-ai-drafts-need-heavy-editing/",
+   "published": "2026-09-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to build a brand voice system that AI can follow",
+   "url": "https://gpt3.marketing/blog/brand-voice-system-for-ai/",
+   "published": "2026-09-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why AI content all sounds the same, and how to escape it",
+   "url": "https://gpt3.marketing/blog/why-ai-content-sounds-the-same/",
+   "published": "2026-09-28",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What few-shot prompting in 2020 still teaches content teams",
+   "url": "https://gpt3.marketing/blog/few-shot-prompting-lessons-2020/",
+   "published": "2026-10-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI content detectors: what they catch, what they miss and why it matters less than you think",
+   "url": "https://gpt3.marketing/blog/ai-content-detectors-explained/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI disclosure for brands: when and how to say you used AI",
+   "url": "https://gpt3.marketing/blog/ai-content-disclosure-for-brands/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI-written email copy: keeping newsletters human in 2027",
+   "url": "https://gpt3.marketing/blog/ai-email-copy-that-sounds-human/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why audiences are pushing back on AI content, and what brands should do",
+   "url": "https://gpt3.marketing/blog/audiences-pushing-back-on-ai-content/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Content trends for 2027: what generative AI changed in a year",
+   "url": "https://gpt3.marketing/blog/content-trends-2027/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to humanise AI content without pretending you did not use AI",
+   "url": "https://gpt3.marketing/blog/how-to-humanise-ai-content/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to use ChatGPT for marketing: seven jobs it does well and four to keep human",
+   "url": "https://gpt3.marketing/blog/how-to-use-chatgpt-for-marketing/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The marketing engineer and the editor: who owns AI content quality?",
+   "url": "https://gpt3.marketing/blog/marketing-engineer-and-the-editor/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Prompt templates for marketers: briefs, not magic words",
+   "url": "https://gpt3.marketing/blog/prompt-templates-for-marketers/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Writing for AI search: content that assistants quote",
+   "url": "https://gpt3.marketing/blog/writing-for-ai-search/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

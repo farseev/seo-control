@@ -1,0 +1,144 @@
+{
+ "articles": [
+  {
+   "title": "How to brief AI agents: a brief template for conductors",
+   "url": "https://agentc.marketing/blog/how-to-brief-ai-agents/",
+   "published": "2026-07-06",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why every AI agent decision needs an audit trail | AgentC",
+   "url": "https://agentc.marketing/blog/audit-trail-for-ai-agents/",
+   "published": "2026-07-20",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Optimisation agents and the vanity metric trap | AgentC",
+   "url": "https://agentc.marketing/blog/ai-optimisation-beyond-vanity-metrics/",
+   "published": "2026-07-27",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why AI creative needs a human edit, and what to cut | AgentC",
+   "url": "https://agentc.marketing/blog/ai-creative-needs-a-human-edit/",
+   "published": "2026-08-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How AI agents do audience research without guessing | AgentC",
+   "url": "https://agentc.marketing/blog/ai-agents-audience-research/",
+   "published": "2026-08-10",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Keeping human connection in automated marketing | AgentC",
+   "url": "https://agentc.marketing/blog/human-connection-automated-marketing/",
+   "published": "2026-08-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The future marketing org: fewer handoffs, more conductors",
+   "url": "https://agentc.marketing/blog/future-marketing-org-agents/",
+   "published": "2026-08-24",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "How to govern AI marketing agents: a one-page charter | AgentC",
+   "url": "https://agentc.marketing/blog/governing-ai-marketing-agents/",
+   "published": "2026-09-07",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Human-in-the-loop marketing: where to put the checkpoints",
+   "url": "https://agentc.marketing/blog/human-in-the-loop-marketing/",
+   "published": "2026-09-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "What is agentic marketing, and who conducts the agents?",
+   "url": "https://agentc.marketing/blog/what-is-agentic-marketing/",
+   "published": "2026-10-05",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI agent security for marketing teams: permissions, data and trust",
+   "url": "https://agentc.marketing/blog/ai-agent-security-for-marketing-teams/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI agents for marketplace sellers: listings, reviews and promotions",
+   "url": "https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI agents in marketing going into 2027: what actually works",
+   "url": "https://agentc.marketing/blog/ai-agents-in-marketing-2027-what-works/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "AI search visibility: an agent audit of how assistants describe your brand",
+   "url": "https://agentc.marketing/blog/ai-search-visibility-agent-audit/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Brand monitoring agents: watching your reputation without drowning in alerts",
+   "url": "https://agentc.marketing/blog/brand-monitoring-agents/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "A churn signal agent: listening for cancel intent before customers leave",
+   "url": "https://agentc.marketing/blog/churn-signal-agent/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "A competitor ad monitoring agent: using the Meta Ad Library without the scrolling",
+   "url": "https://agentc.marketing/blog/competitor-ad-monitoring-agent/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "A creator vetting agent: shortlisting KOLs by what their followers say",
+   "url": "https://agentc.marketing/blog/creator-vetting-agent/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Your first 90 days with marketing agents: a Q1 2027 plan",
+   "url": "https://agentc.marketing/blog/first-90-days-with-marketing-agents/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Marketing engineer or conductor? Who should run your AI agents",
+   "url": "https://agentc.marketing/blog/marketing-engineer-vs-conductor/",
+   "published": "2026-12-13",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

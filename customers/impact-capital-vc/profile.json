@@ -1,0 +1,115 @@
+{
+  "slug": "impact-capital-vc",
+  "brand": "Impact Capital VC",
+  "brand_terms": [
+    "impact capital vc"
+  ],
+  "one_line": "Impact Capital VC is a venture fund that backs unconventional agentic AI companies.",
+  "site_url": "https://impact-capital.vc",
+  "languages": [
+    "en",
+    "zh-Hans",
+    "es",
+    "hi",
+    "ar",
+    "fr",
+    "pt",
+    "ru",
+    "ja",
+    "de",
+    "id",
+    "bn",
+    "ur",
+    "tr",
+    "ko",
+    "vi"
+  ],
+  "market": {
+    "country": "SG",
+    "industry": "venture capital for agentic AI",
+    "audience": "founders of AI companies and people who follow the sector"
+  },
+  "timezone": "Asia/Singapore",
+  "offers": [
+    {
+      "name": "Portfolio",
+      "url": "https://impact-capital.vc/en/"
+    }
+  ],
+  "competitors": [],
+  "author": {
+    "name": "Impact Capital VC Research",
+    "role": "",
+    "url": "https://impact-capital.vc/en/"
+  },
+  "voice": {
+    "notes": "Plain, specific, answer first. Match the newest articles on the site.",
+    "examples": []
+  },
+  "site": {
+    "repo": "impact-capital/website",
+    "branch": "gh-pages",
+    "platform": "other-markdown",
+    "url_pattern": "/en/perspectives/{slug}/",
+    "file_pattern": "dist/en/perspectives/{slug}/index.html",
+    "blog_path": "/en/perspectives/",
+    "sitemap_path": "sitemap.xml",
+    "sitemap_url": "https://impact-capital.vc/sitemap.xml",
+    "llms_path": "llms.txt",
+    "notes": "Read README.md first. Sources are on main, the live site is the branch gh-pages (the contents of dist/). Add each article to ARTICLES in src/build.py (next id, slug, date, BlogPosting; newest first) and under articles in all 16 files of src/i18n/, with the same fields as the existing ones: title, desc, body, takeaways, faq_q, faq_a. List sources in SOURCES. Each id needs assets/img/<id>.webp and <id>-sm.webp: make them as new crops of the site's own pictures. Build: pip install babel, then in src: BASE_URL=https://impact-capital.vc python3 build.py. Commit to main, then publish with: git subtree push --prefix dist origin gh-pages. The site belongs to a separate GitHub account, impact-capital. Until it gives farseev write access, pushes are refused and the site is blocked. SUBJECT OF THIS SITE: how agentic AI companies are built: products, research, founders, teams, adoption by industry, AI governance, the Singapore and Asia start-up scene. This is a venture fund, so never write anything that could be read as investment advice, an offer or a promise: no returns, valuations, share prices, fund performance, forecasts of what will gain value, or invitations to invest. No articles about the private life of, or allegations against, real people. State nothing about the fund or a portfolio company that is not on the site."
+  },
+  "narratives": {
+    "mode": "off",
+    "connector": null,
+    "workspace_id": null,
+    "workspace_name": null,
+    "scope": null,
+    "allow_create": false,
+    "max_age_days": 90,
+    "reason": "No workspace covers venture capital."
+  },
+  "google": {
+    "access": "chrome",
+    "search_console_property": "sc-domain:impact-capital.vc",
+    "analytics_property_id": null,
+    "ads_geo_ids": [
+      2702
+    ],
+    "ads_language_id": 1000,
+    "trends_geo": "",
+    "trends_industry_terms": [
+      "agentic AI",
+      "AI startup",
+      "AI agents"
+    ]
+  },
+  "reviewer": {
+    "name": "Prof. Aleks Farseev",
+    "github": "farseev"
+  },
+  "run": {
+    "articles": 5,
+    "approval": "none",
+    "pace": {
+      "mode": "all"
+    },
+    "dates": "one article for each weekday, Monday to Friday, of the week after the Sunday run",
+    "all_languages": true,
+    "request_indexing_in_chrome": true
+  },
+  "rules": {
+    "sensitive_topic": false,
+    "min_words": 600,
+    "max_words": 2000,
+    "banned_phrases": [],
+    "never_mention": [],
+    "avoid_topics": [
+      "medical or health advice",
+      "investment or financial advice",
+      "legal advice",
+      "safety advice",
+      "returns, valuations, share prices, fund performance or invitations to invest",
+      "private life of or allegations against real people"
+    ]
+  }
+}

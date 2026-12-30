@@ -1,0 +1,81 @@
+{
+ "articles": [
+  {
+   "title": "Responsible AI as an investment criterion",
+   "url": "https://impact-capital.vc/en/perspectives/responsible-ai-governance-investment-criterion/",
+   "published": "2025-09-16",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Agentic AI for SMEs: automating cross-border growth",
+   "url": "https://impact-capital.vc/en/perspectives/agentic-ai-smes-cross-border-commerce/",
+   "published": "2025-10-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Scientist-founders: why researchers build the best agentic AI companies",
+   "url": "https://impact-capital.vc/en/perspectives/scientist-founders-agentic-ai/",
+   "published": "2025-12-09",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Asia's AI corridor: why Singapore is a launchpad for agentic startups",
+   "url": "https://impact-capital.vc/en/perspectives/singapore-asia-ai-corridor-venture/",
+   "published": "2026-02-03",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Valuation discipline in the AI boom: lessons from past cycles",
+   "url": "https://impact-capital.vc/en/perspectives/valuation-discipline-in-the-ai-boom/",
+   "published": "2026-03-17",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "From search to answers: GEO and AEO as a new venture category",
+   "url": "https://impact-capital.vc/en/perspectives/from-search-to-answers-geo-aeo-venture-opportunity/",
+   "published": "2026-04-28",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Compute economics: how falling inference costs reshape AI startups",
+   "url": "https://impact-capital.vc/en/perspectives/compute-economics-ai-startups/",
+   "published": "2026-06-10",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Beyond the foundation model: building moats in the application layer",
+   "url": "https://impact-capital.vc/en/perspectives/application-layer-moats-beyond-foundation-models/",
+   "published": "2026-07-21",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "Why agentic AI is the next venture frontier",
+   "url": "https://impact-capital.vc/en/perspectives/why-agentic-ai-is-the-next-venture-frontier/",
+   "published": "2026-09-02",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The AI capital supercycle: where venture money is really flowing",
+   "url": "https://impact-capital.vc/en/perspectives/ai-capital-supercycle-venture-funding/",
+   "published": "2026-10-14",
+   "target_query": null,
+   "run": "before autopilot"
+  },
+  {
+   "title": "The Jensen Huang investigation: what it could mean for the AI industry",
+   "url": "https://impact-capital.vc/en/perspectives/nvidia-ceo-investigation-ai-industry-impact/",
+   "published": "2026-11-09",
+   "target_query": null,
+   "run": "before autopilot"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # seo-control
 
-Settings, past topics and run status for the weekly articles on seven websites.
+Settings, past topics and run status for the weekly articles on sixteen websites: seven main sites, and nine group sites added on 30 December 2026.
 This repository is public. Never put Search Console, Analytics or keyword figures, keys, or messages in it.
 
 | Folder | What it holds |
@@ -8,7 +8,9 @@ This repository is public. Never put Search Console, Analytics or keyword figure
 | `customers/<site>/profile.json` | Settings for one site: repository, address pattern, languages, rules |
 | `customers/<site>/history.json` | Every article already published, so no topic repeats |
 | `customers/<site>/queue.json` | Which new pages have been sent to Google |
-| `runs/<Monday date>/status.json` | How far that week's run got, site by site |
+| `runs/<Monday date>/status.json` | How far that week's run got on the seven main sites |
+| `runs/<Monday date>/status-group.json` | The same for the nine group sites, in the same format |
+| `tools/` | Helpers that add articles and covers to the eight SOMIN Group sites |
 
 ## status.json
 
@@ -22,9 +24,20 @@ One file per week, named after the Monday the articles are dated from.
 `state` is `waiting`, `working`, `published` or `blocked`. A site marked `working` and updated less than 2.5 hours ago belongs to a run that is still going.
 A whole week marked `blocked` with the problem "Not scheduled" is skipped on purpose, and nobody needs an alert about it.
 
+## Main sites and group sites
+
+Two scheduled runs share the work, and each keeps to its own list and its own status file:
+
+- **Main sites** (`status.json`): somin-ai, touchigh-ai, defygroup-ai, accordion-sg, faithdriven-sg, orthodox-sg, farseev-com.
+- **Group sites** (`status-group.json`): mondays-marketing, somonitor-ai, fmedia-marketing, agentc-marketing, gpt3-marketing, gpt5-marketing, mindfuse-sg, snmrush-com, impact-capital-vc.
+
+The group sites sit close together in subject. Each profile's `site.notes` gives the site its own subject. Before picking topics, read `history.json` of every site here: the same question is never answered on two of these websites.
+
+impact-capital-vc waits until the GitHub account impact-capital gives farseev write access to `impact-capital/website`.
+
 ## All sites run the same way
 
-The owner decided on 30 December 2026 that all seven sites run alike: same steps, same checks, same day, no special conditions for one site. Everything a run needs is in the site's `profile.json` and in the site's own repository. A run never needs a document from a Claude project, and never marks a site `blocked` because such a document cannot be read, or because a picture cannot be made. Notes in `runs/` from before that date that say otherwise are out of date.
+The owner decided on 30 December 2026 that all seven main sites run alike: same steps, same checks, same day, no special conditions for one site. Everything a run needs is in the site's `profile.json` and in the site's own repository. A run never needs a document from a Claude project, and never marks a site `blocked` because such a document cannot be read, or because a picture cannot be made. Notes in `runs/` from before that date that say otherwise are out of date.
 
 The only difference is in the links:
 

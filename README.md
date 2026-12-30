@@ -8,8 +8,7 @@ This repository is public. Never put Search Console, Analytics or keyword figure
 | `customers/<site>/profile.json` | Settings for one site: repository, address pattern, languages, rules |
 | `customers/<site>/history.json` | Every article already published, so no topic repeats |
 | `customers/<site>/queue.json` | Which new pages have been sent to Google |
-| `runs/<Monday date>/status.json` | How far that week's run got on the seven main sites |
-| `runs/<Monday date>/status-group.json` | The same for the nine group sites, in the same format |
+| `runs/<Monday date>/status.json` | How far that week's run got, site by site, for all sixteen sites |
 | `tools/` | Helpers that add articles and covers to the eight SOMIN Group sites |
 
 ## status.json
@@ -26,10 +25,10 @@ A whole week marked `blocked` with the problem "Not scheduled" is skipped on pur
 
 ## Main sites and group sites
 
-Two scheduled runs share the work, and each keeps to its own list and its own status file:
+The same weekly tasks do all sixteen, main sites first:
 
-- **Main sites** (`status.json`): somin-ai, touchigh-ai, defygroup-ai, accordion-sg, faithdriven-sg, orthodox-sg, farseev-com.
-- **Group sites** (`status-group.json`): mondays-marketing, somonitor-ai, fmedia-marketing, agentc-marketing, gpt3-marketing, gpt5-marketing, mindfuse-sg, snmrush-com, impact-capital-vc.
+- **Main sites:** somin-ai, touchigh-ai, defygroup-ai, accordion-sg, faithdriven-sg, orthodox-sg, farseev-com.
+- **Group sites:** mondays-marketing, somonitor-ai, fmedia-marketing, agentc-marketing, gpt3-marketing, gpt5-marketing, mindfuse-sg, snmrush-com, impact-capital-vc.
 
 The group sites sit close together in subject. Each profile's `site.notes` gives the site its own subject. Before picking topics, read `history.json` of every site here: the same question is never answered on two of these websites.
 

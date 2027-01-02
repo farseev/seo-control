@@ -10,6 +10,7 @@ This repository is public. Never put Search Console, Analytics or keyword figure
 | `customers/<site>/queue.json` | Which new pages have been sent to Google |
 | `runs/<Monday date>/status.json` | How far that week's run got, site by site, for all sixteen sites |
 | `tools/` | Helpers that add articles and covers to the eight SOMIN Group sites |
+| `tools/seo-skill/` | Social listening guide and topic scorer, for runs whose copy of the seo-aeo-geo-autopilot skill does not have them yet |
 
 ## status.json
 
@@ -46,6 +47,10 @@ The only difference is in the links:
 | `orthodox-sg` | `tools/crosslinks.py`: each Reading to the calendar, fasting, Liturgy, Audio Bible or parishes, and to related Readings |
 
 Pictures: a site whose articles each have their own picture gets a new one per article. Where a profile has `images`, it gives the style, sizes and spending limit; without a name in `approved_by`, make no paid pictures and use an existing one.
+
+## Social listening
+
+Decided on 3 January 2027, for all sixteen sites: when a connected browser is signed in to Brandwatch, a run looks at recent posts about the site's topics in several countries, and chooses topics and angles from what people struggle with (pains) and what makes them happy (joys). Nobody signed in: the run carries on without it. A site can set `listening` in its profile (`mode`, `countries`, `terms`). Never commit listening data, figures or posts here.
 
 ## Insight angles
 

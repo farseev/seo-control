@@ -32,7 +32,7 @@ The same weekly tasks do all sixteen, main sites first:
 
 The group sites sit close together in subject. Each profile's `site.notes` gives the site its own subject. Before picking topics, read `history.json` of every site here: the same question is never answered on two of these websites.
 
-impact-capital-vc waits until the GitHub account impact-capital gives farseev write access to `impact-capital/website`.
+Two sites are published with a button in the browser, because Claude cannot push to their repositories: defygroup-ai (staging branch `defy-website-sync` in farseev/defy) and impact-capital-vc (staging branch `impact-capital-sync` in this repository). The button is the workflow "Sync from staging branch" in each site's repository, and works in any Chrome signed in to GitHub as farseev. The branch `impact-capital-sync` holds website files only and is never merged into `main`.
 
 ## All sites run the same way
 
